@@ -40,8 +40,14 @@ def fixture(path):
         return {'views': []}
     if path in ('/api/inbox/people', '/api/leads', '/api/contacts', '/api/clients',
                 '/api/deals', '/api/invoices', '/api/payments', '/api/commissions',
-                '/api/expenses', '/api/hr/employees'):
+                '/api/expenses'):
         return {'rows': [], 'nextCursor': None}
+    if path == '/api/hr/employees':
+        return {'items': [], 'nextCursor': None}
+    if path in ('/api/hr/leave', '/api/hr/holidays'):
+        return {'items': []}
+    if path == '/api/hr/settings/sensitive-roles':
+        return {'roles': ['admin', 'hr'], 'updatedAt': '2026-12-10T00:00:00Z'}
     if path == '/api/users':
         return {'users': [dict(USER, deactivatedAt=None)]}
     if path == '/api/inbox/quick-replies':
@@ -112,7 +118,7 @@ class Handler(BaseHTTPRequestHandler):
             data = data.replace('<title>Premium Edge OS</title>', '<title>Ahmed CRM</title>')
             data = re.sub(r'<script>try\{var s=localStorage.getItem\("pe-theme"\).*?</script>', '', data)
             data = data.replace('</head>', '<link rel="stylesheet" href="/ui/theme.css"><script src="/ui/theme.js"></script></head>')
-            data = data.replace('</body>', '<aside id="local-inspection-notice">Local preview · Sample data · Changes are not saved</aside></body>')
+            data = data.replace('</body>', '<nav id="workspace-recovery" aria-label="Recovery navigation"><a href="/leads">← Back to workspace</a><a href="/">Overview</a></nav><aside id="local-inspection-notice">Local preview · Sample data · Changes are not saved</aside></body>')
             return self.send_bytes(200, data.encode(), 'text/html; charset=utf-8')
         if not candidate.is_file():
             return self.send_json(404, {'error': 'local_asset_missing'})

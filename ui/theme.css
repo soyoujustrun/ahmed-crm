@@ -84,3 +84,8 @@ main [data-testid="empty-state"], main .border-dashed { background: var(--pe-car
   main header div:has(> input[type="search"]) { flex: 1 1 0%; width: auto; min-width: 0; }
   [data-ahmed-path="/leads"] main .border-dashed button { display: none; }
 }
+/* Recovery links live outside the application error boundary. */
+#workspace-recovery { display: none; position: fixed; top: 20px; left: 20px; z-index: 100000; gap: 12px; padding: 10px 14px; border: 1px solid var(--pe-hairline); border-radius: 10px; background: var(--pe-card); box-shadow: var(--ahmed-shadow); font: 14px/1.5 var(--ahmed-sans); color: var(--pe-gold-text); }
+body:has(#root h3):not(:has(#root nav[aria-label="Primary"])) #workspace-recovery { display: flex; }
+#workspace-recovery a { padding: 4px 8px; border-radius: 6px; }
+#workspace-recovery a:hover { background: var(--ahmed-soft); }

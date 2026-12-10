@@ -71,6 +71,20 @@ class LocalChecks(unittest.TestCase):
         self.assertEqual(self.request('GET', '/ui/theme.js')[0], 200)
         self.assertEqual(self.request('GET', '/ui/../README.md')[0], 403)
 
+    def test_hr_list_contract(self):
+        status, _, body = self.request('GET', '/api/hr/employees')
+        self.assertEqual(status, 200)
+        data = json.loads(body)
+        self.assertEqual(data['items'], [])
+        self.assertIsNone(data['nextCursor'])
+        self.assertEqual(json.loads(self.request('GET', '/api/hr/leave')[2])['items'], [])
+
+    def test_recovery_navigation_is_outside_application(self):
+        body = self.request('GET', '/hr')[2].decode()
+        self.assertIn('aria-label="Recovery navigation"', body)
+        self.assertIn('href="/leads"', body)
+        self.assertGreater(body.index('id="workspace-recovery"'), body.index('id="root"'))
+
     def test_identity_is_synthetic(self):
         status, headers, body = self.request('GET', '/api/me')
         self.assertEqual(status, 200)
