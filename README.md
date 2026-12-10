@@ -2,7 +2,7 @@
 
 Local frontend investigation and backend reconstruction for Premium Edge OS.
 
-Target: **soyoujustrun/ahmed-crm**, private. No live credentials, session cookies, production database or email attachment is included.
+Repository: **[soyoujustrun/ahmed-crm](https://github.com/soyoujustrun/ahmed-crm)**, private. No live credentials, session cookies, production database or email attachment is included.
 
 ## Run locally
 
