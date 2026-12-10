@@ -1,0 +1,1 @@
+var e=e=>e===`withdrawal`||e===`deposit`,t=new Set([`cash`,`card`,`other`]);function n(e){return t.has(String(e??``))?null:`cash`}function r(e){return e===`cash`?`bank_transfer`:null}export{n,r,e as t};

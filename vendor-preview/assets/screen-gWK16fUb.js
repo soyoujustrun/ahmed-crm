@@ -1,0 +1,1 @@
+var e=`(min-width: 1024px)`,t=`(min-width: 1440px)`,n=`(min-width: 1920px)`,r=`(min-width: 640px)`;export{n as i,r as n,t as r,e as t};

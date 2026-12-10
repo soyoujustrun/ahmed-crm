@@ -1,0 +1,1 @@
+function e(e,t,n){return{lists:e.getQueriesData({queryKey:t}),details:e.getQueriesData({queryKey:n})}}function t(e,t){for(let[n,r]of t.lists)e.setQueryData(n,r);for(let[n,r]of t.details)e.setQueryData(n,r)}function n(e,t,n){e.setQueriesData({queryKey:t},e=>e&&{...e,pages:e.pages.map(e=>({...e,rows:e.rows.flatMap(e=>n(e)??[])}))})}export{t as n,e as r,n as t};

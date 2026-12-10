@@ -1,0 +1,13 @@
+# Never commit credentials, browser sessions or production exports
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+node_modules/
+__pycache__/
+.DS_Store
+private/
+raw-evidence/

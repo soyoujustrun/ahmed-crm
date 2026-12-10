@@ -1,0 +1,1 @@
+var e=.6;function t(e,...t){let n=t.map(t=>e[t]).filter(e=>typeof e==`number`&&Number.isFinite(e));return n.length===0?null:Math.min(...n)}export{t as n,e as t};

@@ -1,0 +1,1 @@
+import{kt as e}from"./api-Bjw-7XAh.js";function t(t){if(t.titleKey!==`callback`)return t.title;let n=(t.titleName??``).trim();return n===``?e(`task.title.callbackUnnamed`):e(`task.title.callback`,{name:n})}export{t};

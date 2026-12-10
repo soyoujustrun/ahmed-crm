@@ -1,0 +1,1 @@
+var e={meta:{persist:!1}},t={...e,gcTime:0};export{e as n,t};

@@ -1,0 +1,1 @@
+function e(e){if(!Number.isSafeInteger(e)||e<0)throw RangeError(`formatAed needs integer fils >= 0`);let t=Math.trunc(e/100),n=e-t*100,r=String(t).replace(/\B(?=(\d{3})+(?!\d))/g,`,`);return n===0?`AED ${r}`:`AED ${r}.${String(n).padStart(2,`0`)}`}function t(t,{plus:n=!1}={}){return t<0?`-${e(-t)}`:n&&t>0?`+${e(t)}`:e(t)}export{t as n,e as t};

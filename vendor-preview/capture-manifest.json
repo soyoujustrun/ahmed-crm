@@ -1,0 +1,1169 @@
+{
+  "captured_at": "2026-12-10T18:26:52.923275+00:00",
+  "origin": "https://pe-crm-preview.ceo-eb8.workers.dev",
+  "kind": "public compiled frontend only",
+  "authenticated": false,
+  "files": [
+    {
+      "path": "index.html",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/",
+      "bytes": 4427,
+      "sha256": "90b3a1ddb75d5d93e1aee36d371ccc7e01416ad24f390ec3a3d4aa03a73e32db"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/manifest.webmanifest",
+      "bytes": 736,
+      "sha256": "b488dbc7b1bd30f2b31946742737dcb491ce3e67fe333a006bf558b7335533f5"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/favicon.ico",
+      "bytes": 3623,
+      "sha256": "68533a513c20be51252c20e41ace5f7a8fa84632c68372dac8560821ac0a4297"
+    },
+    {
+      "path": "favicon-32.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/favicon-32.png",
+      "bytes": 1131,
+      "sha256": "91cd1ce99346ee3192fd36087e9ed25b728077a7d419f64d89814c0a47c81992"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/icons/apple-touch-icon.png",
+      "bytes": 8412,
+      "sha256": "dd96fef32ff8d4ae88868f1adc21ac687683a61d3e3384e20cad4299c73844cc"
+    },
+    {
+      "path": "assets/index-DxqzxySP.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/index-DxqzxySP.js",
+      "bytes": 497719,
+      "sha256": "858beb78df6bced9ede261d1ffcb38d35788122e49f6cbd785c65f5da95a1761"
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/rolldown-runtime-XKyaHtl9.js",
+      "bytes": 726,
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7"
+    },
+    {
+      "path": "assets/api-Bjw-7XAh.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/api-Bjw-7XAh.js",
+      "bytes": 382882,
+      "sha256": "a71c3ab71350555c27cd8871b36b056dddddc99869c0a9928ca5789e9149d3a5"
+    },
+    {
+      "path": "assets/dist-BLmY6xe0.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/dist-BLmY6xe0.js",
+      "bytes": 11365,
+      "sha256": "431c0679fa2aad3f913211fc791f5e87505d3941c25a6e258b858a2ad897d1e1"
+    },
+    {
+      "path": "assets/useRouter-SJXqPG5W.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/useRouter-SJXqPG5W.js",
+      "bytes": 188,
+      "sha256": "342eaf399fdb048963eb632e5779de59f77020a0c1599bbcf47ba999d80f4784"
+    },
+    {
+      "path": "assets/utils-BsF5wWje.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/utils-BsF5wWje.js",
+      "bytes": 3088,
+      "sha256": "958c18fd00568445c319d100dda43f324b8d4f07ac7be6f0af9247d903df8668"
+    },
+    {
+      "path": "assets/matchContext-DiZAo_AG.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/matchContext-DiZAo_AG.js",
+      "bytes": 52486,
+      "sha256": "e594f829b238c01abd5458b64b0a5e9f9c7e7c9d6d729c97713334f3de4be395"
+    },
+    {
+      "path": "assets/useMatch-J-u08SLr.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/useMatch-J-u08SLr.js",
+      "bytes": 2416,
+      "sha256": "f7be0d18a1ca221892173e42283b90688593fdd32727a850cec42fd8bcd32f70"
+    },
+    {
+      "path": "assets/button-CEEEC90s.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/button-CEEEC90s.js",
+      "bytes": 1043,
+      "sha256": "a5221679997e8fa0fb13dda3454a0c3aca3b1b3dd35fc03a9b951cfbed548e78"
+    },
+    {
+      "path": "assets/window-C2nSsgLM.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/window-C2nSsgLM.js",
+      "bytes": 33591,
+      "sha256": "a8829e30596f1b86711357dc8c56fa3a917bb23f159330179bc1ac29b8a25161"
+    },
+    {
+      "path": "assets/dialog-ChPT02qu.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/dialog-ChPT02qu.js",
+      "bytes": 352,
+      "sha256": "ec98af78b9d4c82f3cfacbd710146580f8601d8042273036ba159bce265c0a05"
+    },
+    {
+      "path": "assets/field-DSaE7TMD.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/field-DSaE7TMD.js",
+      "bytes": 1048,
+      "sha256": "fb448b15b3a9afc016b79acdfd96a42f39845637106062f38a6d6ceb1744a7e2"
+    },
+    {
+      "path": "assets/session-B0yFDkEE.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/session-B0yFDkEE.js",
+      "bytes": 12111,
+      "sha256": "6818a16da31382ac60437b071958d0a560a2885b5ab21ad29f22219caef5d55d"
+    },
+    {
+      "path": "assets/CheckCircle.es-dN6tP9MW.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/CheckCircle.es-dN6tP9MW.js",
+      "bytes": 2134,
+      "sha256": "b1031fef409cfe08f41295e4385b363886035e66cad70c6ff72917c3174b69f1"
+    },
+    {
+      "path": "assets/Warning.es-B58he2mB.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Warning.es-B58he2mB.js",
+      "bytes": 3379,
+      "sha256": "9bffd7e5da1e0a296d9a30dc4264f05d9d76b9650e945750edff294a4eade20a"
+    },
+    {
+      "path": "assets/toast-CsxAUWJk.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/toast-CsxAUWJk.js",
+      "bytes": 25733,
+      "sha256": "1a2ad66f47afc78bd57fdecf8f92532cddb16aa91cbf7d29c1c43810f2cce9b2"
+    },
+    {
+      "path": "assets/link-C-SGMQNZ.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/link-C-SGMQNZ.js",
+      "bytes": 4229,
+      "sha256": "4d2a4e85cf747a98e3ce18b0c6c02e7edc3041356253662b328b2626e37d7c1e"
+    },
+    {
+      "path": "assets/screen-gWK16fUb.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/screen-gWK16fUb.js",
+      "bytes": 135,
+      "sha256": "e3d15087ed3bbf89af6e0c6943465c2c8f32d19468f6fa2810ee22f3ad793b13"
+    },
+    {
+      "path": "assets/CaretRight.es-BgWq4RXa.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/CaretRight.es-BgWq4RXa.js",
+      "bytes": 1428,
+      "sha256": "3866665ae58d00228d6fbebff2e322ed1b3c6dcbd7b5ee0a6290a65c6a669575"
+    },
+    {
+      "path": "assets/FileText.es-DXEoob-T.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/FileText.es-DXEoob-T.js",
+      "bytes": 2663,
+      "sha256": "a1eca06876f571bd195f2c276546a71c9fd3447a5a6897c11c1555ce71d96ea3"
+    },
+    {
+      "path": "assets/use-media-query-BSZUnoYn.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/use-media-query-BSZUnoYn.js",
+      "bytes": 422,
+      "sha256": "d05c70fb03b509087981a6df5986d23bdf542d8b58f6cdfacef5970c487f1682"
+    },
+    {
+      "path": "assets/Sparkle.es-CD0xld3M.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Sparkle.es-CD0xld3M.js",
+      "bytes": 4495,
+      "sha256": "408fc06afe5941cb0a2e779c9f5964ddad04ff1b32e1257b4f37fddc15e01eee"
+    },
+    {
+      "path": "assets/src-BswlubZb.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/src-BswlubZb.js",
+      "bytes": 59191,
+      "sha256": "aa793ae251466fad82f43343813bec79bee40aeb174062a400c41ce048f0f22d"
+    },
+    {
+      "path": "assets/esm-C-aVNT1m.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/esm-C-aVNT1m.js",
+      "bytes": 33906,
+      "sha256": "d25bbd6c89d969327deca10896afd25f48b9650468e890e817f14e4680ece3d0"
+    },
+    {
+      "path": "assets/virtual-rows-C5zfozTY.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/virtual-rows-C5zfozTY.js",
+      "bytes": 989,
+      "sha256": "f98e2ee6597d23aa82c0b9d72e73ebf601b456f32b207de17fc7ceefc02d0897"
+    },
+    {
+      "path": "assets/HourglassMedium.es-RzfMnR5n.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/HourglassMedium.es-RzfMnR5n.js",
+      "bytes": 3212,
+      "sha256": "80c3ead583b78d68a0747f01b041bce27d827d6dbfe7570d661ca54b19561db4"
+    },
+    {
+      "path": "assets/useInfiniteQuery-BComO3cv.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/useInfiniteQuery-BComO3cv.js",
+      "bytes": 1117,
+      "sha256": "6ee0b51e311feda111836de2cc4601a2a7fdd3975da614b8a14322e4da102be6"
+    },
+    {
+      "path": "assets/useMutation-CTky8zwN.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/useMutation-CTky8zwN.js",
+      "bytes": 2373,
+      "sha256": "e98b67f1425784fe76267d4c96bea9f48bdea110eb6b429aad0d75cd107ad327"
+    },
+    {
+      "path": "assets/realtime-B8AN2IGi.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/realtime-B8AN2IGi.js",
+      "bytes": 5376,
+      "sha256": "ad9d7fdbf2506f0012057746ce0e7bb12a2e17f15dc4a98488b42c24176dd1ea"
+    },
+    {
+      "path": "assets/PaperPlaneTilt.es-CknVSM9P.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/PaperPlaneTilt.es-CknVSM9P.js",
+      "bytes": 2974,
+      "sha256": "b4f516ec51e3c7cd228c6ae552c3ed05b8d9e8e2f8a0833fbdf118c2e16ea569"
+    },
+    {
+      "path": "assets/Paperclip.es-7dC4qe95.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Paperclip.es-7dC4qe95.js",
+      "bytes": 2551,
+      "sha256": "42df01f59bad56924e0b5810bfd73ba1bb50216ddb803e4f0ae640ecba0610f4"
+    },
+    {
+      "path": "assets/Pencil.es-DPATh6pf.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Pencil.es-DPATh6pf.js",
+      "bytes": 2811,
+      "sha256": "c9070ce189e19a66cf9c9f06488c4d27c5d374df243030bc65a1674c69f8e3b0"
+    },
+    {
+      "path": "assets/Plus.es-BOZ0G4lT.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Plus.es-BOZ0G4lT.js",
+      "bytes": 1583,
+      "sha256": "3577174db1042185734cee43d44112a2ccd3b46c9616942f1f97486f60db0709"
+    },
+    {
+      "path": "assets/deals-BsLyCUF7.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/deals-BsLyCUF7.js",
+      "bytes": 531,
+      "sha256": "7a7e9526235f13ac5f74465253dcf2ac83d3b37c78f5080bbe1e3d7cd1152774"
+    },
+    {
+      "path": "assets/kind-BWm0NXbj.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/kind-BWm0NXbj.js",
+      "bytes": 202,
+      "sha256": "16af34cec9cc6a1d0d432fbd846d5479ad1fc072beb994c3cf98a7053eccae57"
+    },
+    {
+      "path": "assets/label-maps-X5EVFhQD.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/label-maps-X5EVFhQD.js",
+      "bytes": 6954,
+      "sha256": "80cbdcd454482227e42eccd3086c918ed58b6954d7f476976a71f3722c971104"
+    },
+    {
+      "path": "assets/Tray.es-BTcutV7c.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Tray.es-BTcutV7c.js",
+      "bytes": 2941,
+      "sha256": "4830708255779453400113355276c23c773cfd4caf845ad618dc80f709228206"
+    },
+    {
+      "path": "assets/dist-qaZcvjmr.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/dist-qaZcvjmr.js",
+      "bytes": 4484,
+      "sha256": "0317c61814f7b2b2cb561216c62e3771f16588bac600a253733d1163f51ea002"
+    },
+    {
+      "path": "assets/dist-C4ISfwjq.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/dist-C4ISfwjq.js",
+      "bytes": 786,
+      "sha256": "e6d018904735a2799820042b8e70d244d24aae5d0d81ae1ad507211e40d87437"
+    },
+    {
+      "path": "assets/dist-EJiqxTsd.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/dist-EJiqxTsd.js",
+      "bytes": 25700,
+      "sha256": "a598a5af29f38d3107f0410ec0763da4360dc9cc3e635466bea3ee99292734f2"
+    },
+    {
+      "path": "assets/index-CS3_X5VP.css",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/index-CS3_X5VP.css",
+      "bytes": 55851,
+      "sha256": "d0a962d297b502e68cafcc924e804e7ca3ae423d3fa649da7459c206ed5deb7a"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/icons/icon-192.png",
+      "bytes": 9319,
+      "sha256": "43bc30bfd8e597f839b19bd01e7106973be0f6f886c15fb7806b3e82ecca6ac2"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/icons/icon-512.png",
+      "bytes": 40617,
+      "sha256": "0272b3791398e74fcb1d2e849640b2f7dbb6938698b9e496d76372be2c91b116"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/icons/icon-maskable-512.png",
+      "bytes": 29838,
+      "sha256": "515f7585b949407febdd05c0fd7a681238271bda0f64796d6c45f8828b4428f7"
+    },
+    {
+      "path": "assets/assistant-dw568t6q.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/assistant-dw568t6q.js",
+      "bytes": 1013,
+      "sha256": "33d6f657ff0f7c64a1435eb1a44049d72f4672a9528c28239be9e987883ee0bb"
+    },
+    {
+      "path": "assets/reconcile-CklNnlp-.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/reconcile-CklNnlp-.js",
+      "bytes": 40748,
+      "sha256": "435fa9c12f097a42b585a0f4e1cb2df3c8fbad911465d3ce4a706063edf40060"
+    },
+    {
+      "path": "assets/layout-BF5_UKU2.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/layout-BF5_UKU2.js",
+      "bytes": 3338,
+      "sha256": "59713ac8bc268eb95175cf9fbf71f37973ad7d097b397d26e20ad131e12e1e1c"
+    },
+    {
+      "path": "assets/ArrowLeft.es-BL84uIC8.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/ArrowLeft.es-BL84uIC8.js",
+      "bytes": 1589,
+      "sha256": "df470da5fb57a285480303d5cf8150e28fd85628d5ecf39dcaa512e53cdbaafc"
+    },
+    {
+      "path": "assets/ArrowSquareOut.es-BcPq6oPg.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/ArrowSquareOut.es-BcPq6oPg.js",
+      "bytes": 2389,
+      "sha256": "849e1c056e1996b24fa282841f0eb94b2db4f23f73caad14d05a56f7eff815d1"
+    },
+    {
+      "path": "assets/Circle.es--ftxIZwd.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Circle.es--ftxIZwd.js",
+      "bytes": 1368,
+      "sha256": "2aa3f22b7b7e59ac7d75b80f5246b43c0c8de16909c8108ea637840e3283db6f"
+    },
+    {
+      "path": "assets/UploadSimple.es-BVGhfSVg.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/UploadSimple.es-BVGhfSVg.js",
+      "bytes": 2092,
+      "sha256": "3b45087f2d87cd61521ebd1f8478f70ecce0c4bc536aa27a5cdae1aefc998e3e"
+    },
+    {
+      "path": "assets/queries-DF5i3Anj.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-DF5i3Anj.js",
+      "bytes": 1338,
+      "sha256": "fae43adff5501745b2320e58eb1f0edc3089d7172ba4004fffd8b72aabd69506"
+    },
+    {
+      "path": "assets/iban-DUIhykOu.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/iban-DUIhykOu.js",
+      "bytes": 1048,
+      "sha256": "19de236ea2fe6219b90e99e4b848426082e3a4d1d5c37182669365c8b2477c7c"
+    },
+    {
+      "path": "assets/bank-entry-words-CHkGtDCX.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/bank-entry-words-CHkGtDCX.js",
+      "bytes": 722,
+      "sha256": "78ee3f9553ea2bf5b4614d8d446b48e2ccfd89a29251acca2378e8792e9dc002"
+    },
+    {
+      "path": "assets/data-table-CTvuHS4g.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/data-table-CTvuHS4g.js",
+      "bytes": 5153,
+      "sha256": "c15b4727a71871b4024b006e59905b3dcc9fb934c14d1ad00e2bef28c5a8c6d8"
+    },
+    {
+      "path": "assets/CaretUp.es-CFlSqd1A.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/CaretUp.es-CFlSqd1A.js",
+      "bytes": 1495,
+      "sha256": "62aadd17b33afa44162ac5001cf088e44f0d486f01fd9212d87b84abfcea12dd"
+    },
+    {
+      "path": "assets/CaretUpDown.es-DSoNm7Wy.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/CaretUpDown.es-DSoNm7Wy.js",
+      "bytes": 2102,
+      "sha256": "23e78e008023f471c9ca517f4fafbc5f68da95d80f0f7fc75c0bb187faaa41b3"
+    },
+    {
+      "path": "assets/money-DVY9c44B.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/money-DVY9c44B.js",
+      "bytes": 270,
+      "sha256": "488fbce94be9f312cedfc470884b39a8f8fe1cd20947e701c66cfd646aec2527"
+    },
+    {
+      "path": "assets/format-aed-P6WABmXW.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/format-aed-P6WABmXW.js",
+      "bytes": 345,
+      "sha256": "b7b8cc50db498db26f3affa8d6804dfa47b760cee3e1dc354acb16fe5a3121e1"
+    },
+    {
+      "path": "assets/queries-BVB1e_Cz.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-BVB1e_Cz.js",
+      "bytes": 628,
+      "sha256": "a7ca88bc539b53259c85acad4c430020f9331593ff492e9b4a4693f3d2795f92"
+    },
+    {
+      "path": "assets/finance-BzLFQ-sy.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/finance-BzLFQ-sy.js",
+      "bytes": 4883,
+      "sha256": "595f514bf60f907211c2c2a1ec70e50fafc93b7997d93543ea383a197f48bea5"
+    },
+    {
+      "path": "assets/combobox-DoSg_an1.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/combobox-DoSg_an1.js",
+      "bytes": 14774,
+      "sha256": "9d03b08816cb28142602387e48013bd82270059c1fe9bf4bf321a45831d2541f"
+    },
+    {
+      "path": "assets/Check.es-Cr-gmC_a.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Check.es-Cr-gmC_a.js",
+      "bytes": 1584,
+      "sha256": "d7eb4a04d936759fffc454d630326daa8832c06024f770e26ce052fe318536c4"
+    },
+    {
+      "path": "assets/popover-BaaCc_Jq.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/popover-BaaCc_Jq.js",
+      "bytes": 5632,
+      "sha256": "6a8b5deed8d5ce62b72625842add4b8a48d2ead5ce28acb314518f8d7a1bfed3"
+    },
+    {
+      "path": "assets/file-drop-Bz_-vcBl.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/file-drop-Bz_-vcBl.js",
+      "bytes": 1753,
+      "sha256": "304ae7aebb4afd18d7520e0dedfc65e2d90607fed70d055656954c5a8957f579"
+    },
+    {
+      "path": "assets/overview-Bn1BwERc.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/overview-Bn1BwERc.js",
+      "bytes": 21999,
+      "sha256": "aa907e94e277a77ec3da852f2548640afd0f092d7458599eaddae130eab5e061"
+    },
+    {
+      "path": "assets/parts-Dqd3b78Z.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/parts-Dqd3b78Z.js",
+      "bytes": 2389,
+      "sha256": "b7a66e237945b98f77a0f0d63f9f262dc6d8be86d25a18a5b90eaf250eb57661"
+    },
+    {
+      "path": "assets/ArrowRight.es-DpR3f_kg.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/ArrowRight.es-DpR3f_kg.js",
+      "bytes": 1580,
+      "sha256": "3cf86f50d654dfa848f787032526cf5ec107909564606d1832a907b7b5cf1f74"
+    },
+    {
+      "path": "assets/ArrowsClockwise.es-DeIKspm0.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/ArrowsClockwise.es-DeIKspm0.js",
+      "bytes": 3331,
+      "sha256": "234188f0abdd506ed16d13525190046ede83d021e3a60bbdc37a26fd7917704c"
+    },
+    {
+      "path": "assets/task-words-DZQRnamd.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/task-words-DZQRnamd.js",
+      "bytes": 216,
+      "sha256": "e03bbb32d77db12fddf4a5e0a75d8e88ed07203837e47cadac07915a819064f3"
+    },
+    {
+      "path": "assets/inbox-COebptsz.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/inbox-COebptsz.js",
+      "bytes": 7990,
+      "sha256": "d9f543a48bf5919cabb39cb66c813bdcf06f924e1c318a998601227badde9428"
+    },
+    {
+      "path": "assets/person-view-CznOcxc8.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/person-view-CznOcxc8.js",
+      "bytes": 106919,
+      "sha256": "f16a45958faf5c0792047120307960965ba74739df31bc06fba46ea0d44e0570"
+    },
+    {
+      "path": "assets/Archive.es-DMo6jqUU.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Archive.es-DMo6jqUU.js",
+      "bytes": 2355,
+      "sha256": "50d09f3fce5f74894e1c42d94ac6854cd40533ca7604bda86797ea16744fb3b6"
+    },
+    {
+      "path": "assets/Clock.es-Clowi9gl.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Clock.es-Clowi9gl.js",
+      "bytes": 1847,
+      "sha256": "8b806126d9a5bb27fe9136ac49826f56bcc8435ba3fa988a719a9440cb265edf"
+    },
+    {
+      "path": "assets/client-file-BZhsJs8V.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/client-file-BZhsJs8V.js",
+      "bytes": 41852,
+      "sha256": "302746a82a31990e18fbba56bde1aabd5314d3f779c4cda71a25806fd5e110b5"
+    },
+    {
+      "path": "assets/tabs-Bop6hjna.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/tabs-Bop6hjna.js",
+      "bytes": 2908,
+      "sha256": "feca743f411af81ce30b038affdf4a3db6d059dcab6dab4534931f88fa78aa89"
+    },
+    {
+      "path": "assets/DownloadSimple.es-Cm-t6CaY.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/DownloadSimple.es-Cm-t6CaY.js",
+      "bytes": 2061,
+      "sha256": "2c46e70f35450793df982536ad6c82bcb8525b470ef7546b799341b63cff64a8"
+    },
+    {
+      "path": "assets/UserPlus.es-CQ8c9cu2.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/UserPlus.es-CQ8c9cu2.js",
+      "bytes": 2898,
+      "sha256": "06b071a00da7b6a99d50f2fa30939c4f57fe103602192f7168b59e3574c01b55"
+    },
+    {
+      "path": "assets/read-confirm-Ba-B2NZp.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/read-confirm-Ba-B2NZp.js",
+      "bytes": 17748,
+      "sha256": "a991481d28a48792598000fe35ef0a2316f85cd72dbc3ef5313c787655dba9c4"
+    },
+    {
+      "path": "assets/checkbox-Bw_ulIln.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/checkbox-Bw_ulIln.js",
+      "bytes": 4977,
+      "sha256": "7c1acaaed3e2ed460647ea1d58a9ace6556ed853b9390f2e9e0c1f70013bb401"
+    },
+    {
+      "path": "assets/confidence-Dt85YdMr.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/confidence-Dt85YdMr.js",
+      "bytes": 161,
+      "sha256": "b8b176a4b4c9675df7af32131c942260734dcf7e6b2a59390c2c76439f63c30a"
+    },
+    {
+      "path": "assets/queries-LyW6Oge7.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-LyW6Oge7.js",
+      "bytes": 4026,
+      "sha256": "7824691fa9b7f9e61409c7d5d7d357d64d11b4dbf80ae55fc3705a707ee413ab"
+    },
+    {
+      "path": "assets/optimistic-cache-OoUnf0Cr.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/optimistic-cache-OoUnf0Cr.js",
+      "bytes": 361,
+      "sha256": "2a4821c0cfdce739f3e0b9d15554697803f59558a93328029a0f808efb0b2e11"
+    },
+    {
+      "path": "assets/country-select-Ce7E2Qo3.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/country-select-Ce7E2Qo3.js",
+      "bytes": 3090,
+      "sha256": "8b86b66bcad16a2cb9c7fb21fad8e732bb021a72defad2ff81dfe590a7785e4b"
+    },
+    {
+      "path": "assets/Lock.es-BqTASfjw.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Lock.es-BqTASfjw.js",
+      "bytes": 2211,
+      "sha256": "1fa5599d56f54e4feb1a018a2a1ea9252ee7709ef862688ef3147c93e0e5395e"
+    },
+    {
+      "path": "assets/upload-picker-D1ZC7abP.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/upload-picker-D1ZC7abP.js",
+      "bytes": 8932,
+      "sha256": "694ecd0afbb7032f909c402d2c9e21956b99d1d99fbe045bf3cc3b13c89b9990"
+    },
+    {
+      "path": "assets/format-818lqVTC.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/format-818lqVTC.js",
+      "bytes": 511,
+      "sha256": "6abb192fee9bfea07fad1714a8aea9572ab8eac2c70e4259edb41568a87a207b"
+    },
+    {
+      "path": "assets/parse-price-DLBzN74F.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/parse-price-DLBzN74F.js",
+      "bytes": 1256,
+      "sha256": "cbdbab56655179e58a639d23ade3c3d09de9e65a9e0f370b7b5e8a588b26bba1"
+    },
+    {
+      "path": "assets/date-picker-DcLDp-U0.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/date-picker-DcLDp-U0.js",
+      "bytes": 71909,
+      "sha256": "c30da85e559db35016f5d6af5cf4cbda5563d04eab74ca77745e11c2c7ae96c2"
+    },
+    {
+      "path": "assets/CaretLeft.es-CyPGrX3v.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/CaretLeft.es-CyPGrX3v.js",
+      "bytes": 1353,
+      "sha256": "35b862be7f45d84860e2a7eece725912cd6420662a98c99b4ea229d15c661c57"
+    },
+    {
+      "path": "assets/Lightning.es-DT3I4SaP.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Lightning.es-DT3I4SaP.js",
+      "bytes": 2423,
+      "sha256": "8ea750104af9994f8ef0937f7d932f0a78a3ab3c32a8390695605dbb88302db8"
+    },
+    {
+      "path": "assets/NotePencil.es-DycvzJVg.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/NotePencil.es-DycvzJVg.js",
+      "bytes": 2790,
+      "sha256": "badde6024429675bb50dd598a6fc1bf7e68736a8629b2cc7c3fca2c9b9a52221"
+    },
+    {
+      "path": "assets/Pause.es-FPhm-X6X.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Pause.es-FPhm-X6X.js",
+      "bytes": 2402,
+      "sha256": "2f9ed46ae48eb32f11c3fdfef5b85f4189661a069807af48a48042fa8644140e"
+    },
+    {
+      "path": "assets/Robot.es-BS-q6LFU.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Robot.es-BS-q6LFU.js",
+      "bytes": 3427,
+      "sha256": "2dbdf384f24630e75f59748f8f53c0e3f0c3995e99eed056317c853c3f5efd9c"
+    },
+    {
+      "path": "assets/bot-words-CBvgxI6d.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/bot-words-CBvgxI6d.js",
+      "bytes": 1697,
+      "sha256": "30c74ee4b84f1c1c885b07667eee5f325c400076dde04700120199c7fcf957de"
+    },
+    {
+      "path": "assets/money-input-CnJc3x2E.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/money-input-CnJc3x2E.js",
+      "bytes": 1832,
+      "sha256": "203b33fdd256f1150cf6ec689a1731c879c7a7bda44baa4cf62580495f340129"
+    },
+    {
+      "path": "assets/queries-C7kfwfGI.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-C7kfwfGI.js",
+      "bytes": 3911,
+      "sha256": "8681d3e7c05f6ea0b58cd2ab2e90730a490071c83b33feb286431606c6cb521d"
+    },
+    {
+      "path": "assets/leads-DSkCkJbz.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/leads-DSkCkJbz.js",
+      "bytes": 27358,
+      "sha256": "db3d51a877f00a6eb990f5a71721ad61a923a79a3aaed892696f343e9e012461"
+    },
+    {
+      "path": "assets/deal-form-CwLmHHVp.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/deal-form-CwLmHHVp.js",
+      "bytes": 9940,
+      "sha256": "e4eb86415abf7e2f01c5f442d468fe2419358783d7b535f75bd9c3af9a8fa594"
+    },
+    {
+      "path": "assets/contact-picker-Cbdc19qF.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/contact-picker-Cbdc19qF.js",
+      "bytes": 1910,
+      "sha256": "354d66b91e42c11bf066394f679ffad50e92d36d4e78a380eaba774177f5eb81"
+    },
+    {
+      "path": "assets/contact-form-D6Au52bZ.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/contact-form-D6Au52bZ.js",
+      "bytes": 4838,
+      "sha256": "ed2fb12a74a098d60e062b475ecc82dbeeeabd3504124f1350ce7dcc68c5bc7c"
+    },
+    {
+      "path": "assets/switch-CmdYfFFR.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/switch-CmdYfFFR.js",
+      "bytes": 4630,
+      "sha256": "a7ff66c85ada2c31d599f38ca06ddb943abdb2c06ad345e22592091181da31e9"
+    },
+    {
+      "path": "assets/from-document-button-D6Fs4I37.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/from-document-button-D6Fs4I37.js",
+      "bytes": 9450,
+      "sha256": "a17f72f4527be5faf4e30fe17832f09019ff64f3523d5dfc02d606f602829eec"
+    },
+    {
+      "path": "assets/queries-Bz6uAhAu.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-Bz6uAhAu.js",
+      "bytes": 4312,
+      "sha256": "3418480dd24784fd70e5081332020d4fe103d8e0ec91a0c57ecbd0d721a6de4d"
+    },
+    {
+      "path": "assets/period-presets-B7n1hPyg.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/period-presets-B7n1hPyg.js",
+      "bytes": 248,
+      "sha256": "ca81893b1b3545adf8feda29e4a4dfd0915e68cf4e4e96ce4c22e857210d7294"
+    },
+    {
+      "path": "assets/import-C-hpRrCW.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/import-C-hpRrCW.js",
+      "bytes": 18300,
+      "sha256": "5315f2a888c88c477de555320e3a9eed69e2033c8d6b02ad0a66a7bdbb356934"
+    },
+    {
+      "path": "assets/import-controls-tJJpX7qI.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/import-controls-tJJpX7qI.js",
+      "bytes": 1094,
+      "sha256": "6ab105171738a75acb12f972290941d949bdf55dd83bee7662ab134ac0868392"
+    },
+    {
+      "path": "assets/tasks-DTk_RPnI.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/tasks-DTk_RPnI.js",
+      "bytes": 18187,
+      "sha256": "cd3bc104ba2c643b1b8f80e34d8345cb554a8ea2d71a75a4321826243d788b2d"
+    },
+    {
+      "path": "assets/digest-Co4lrWtm.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/digest-Co4lrWtm.js",
+      "bytes": 4429,
+      "sha256": "d730b678fe7757cbf45f1964504e70bd9276ef31c11673540f6bbd3946835c8a"
+    },
+    {
+      "path": "assets/contacts-C2m_czee.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/contacts-C2m_czee.js",
+      "bytes": 20605,
+      "sha256": "f52045fc7d3320c7658fbb7dbdb1770b94f9721e02fdf869ae117e1e2d1fffb5"
+    },
+    {
+      "path": "assets/id-read-choices-DXTvCWo6.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/id-read-choices-DXTvCWo6.js",
+      "bytes": 95,
+      "sha256": "b56dce4acc2f78d9facaa8988ba0abb3e06c32f94188416b7c19f63785023e3a"
+    },
+    {
+      "path": "assets/clients-CKSd7rx_.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/clients-CKSd7rx_.js",
+      "bytes": 6355,
+      "sha256": "4d47d6bbf821b19dcd6871bb88135c90e124635a1cccfcd1f5fe2a94c077d4be"
+    },
+    {
+      "path": "assets/deals-CIZOialo.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/deals-CIZOialo.js",
+      "bytes": 7896,
+      "sha256": "18f9ca7bcff7252fd732f3df83caeb09d1577b1af765fd911c16e6236c886f46"
+    },
+    {
+      "path": "assets/stage-stepper-fkzRAHY9.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/stage-stepper-fkzRAHY9.js",
+      "bytes": 2365,
+      "sha256": "706ec8fe462d77cee56da8ec8e6700ce9dfd87e6b1a667a7b3539234058867fc"
+    },
+    {
+      "path": "assets/_dealId-CU6C07WM.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/_dealId-CU6C07WM.js",
+      "bytes": 63777,
+      "sha256": "227a7bdc83e7b6d32d73fe66d8527e897f8e260584cef969dd61ab1bcf2324c6"
+    },
+    {
+      "path": "assets/queries-BjwJ1Ykf.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-BjwJ1Ykf.js",
+      "bytes": 5277,
+      "sha256": "a0eea5b9372b0e0cce84f2cc2194c4b8ac7b697addc8ad31bc35419f649fd81c"
+    },
+    {
+      "path": "assets/queries-B7vkuemq.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-B7vkuemq.js",
+      "bytes": 606,
+      "sha256": "98b1017471ee398921dd0cf3c48943728c7d85ba158b82d37f85473d0426af66"
+    },
+    {
+      "path": "assets/queries-DfOr2_Z0.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-DfOr2_Z0.js",
+      "bytes": 1350,
+      "sha256": "fd3f2257e89ee1d623831c9e83ad5f135d40814c710aba1564452f41fb2f6171"
+    },
+    {
+      "path": "assets/payee-dialog-BGwNaZCI.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/payee-dialog-BGwNaZCI.js",
+      "bytes": 2984,
+      "sha256": "af6e3c387f6b42462d0a3ed5d375bcdde9b8089bf30cd31bfaa0f15dbae384bf"
+    },
+    {
+      "path": "assets/queries-Q6YEkRkm.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-Q6YEkRkm.js",
+      "bytes": 2121,
+      "sha256": "94021f6bc4b2e247830c88022adfacd2d67667e432b10658e2e64303a0bccf9e"
+    },
+    {
+      "path": "assets/finance-VK5NMjHS.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/finance-VK5NMjHS.js",
+      "bytes": 11095,
+      "sha256": "a971a7ec789dd8b7f1411dc8ef4f6a845ae713b1010804618d15e705f60a0d87"
+    },
+    {
+      "path": "assets/queries-DXU_OLQe.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-DXU_OLQe.js",
+      "bytes": 4791,
+      "sha256": "e9567760b93a9d703ea1aef732a5068daaa3a353347cae75a202342e70a01e54"
+    },
+    {
+      "path": "assets/queries-DXgWU7Qb.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-DXgWU7Qb.js",
+      "bytes": 1499,
+      "sha256": "b20ba845cbe3ed4b24734f65aff36667820c45b3e4e6940f83111b89fb4f8ab4"
+    },
+    {
+      "path": "assets/queries-CaomWhqU.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-CaomWhqU.js",
+      "bytes": 344,
+      "sha256": "1afd1ae45237a696c1c2e97a760f55906b12cc45d49925b6a3e45b79ded1f895"
+    },
+    {
+      "path": "assets/invoices-iBMu8dLw.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/invoices-iBMu8dLw.js",
+      "bytes": 7164,
+      "sha256": "1c03287d9bb8abb1fa432552b4b16e67b97c2f8074313ee559fa4a843718cede"
+    },
+    {
+      "path": "assets/status-chip-BpZuhdBt.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/status-chip-BpZuhdBt.js",
+      "bytes": 9493,
+      "sha256": "c8073b540548212ba3192d649823cc3ee119c03d479ddce7365733ef6e6a70a1"
+    },
+    {
+      "path": "assets/_invoiceId-C9jRKVLc.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/_invoiceId-C9jRKVLc.js",
+      "bytes": 21758,
+      "sha256": "ffd018346bb7c0a05c79db244ab4e648b224a9916f9ffcac3aa12bfc1e09b6db"
+    },
+    {
+      "path": "assets/Printer.es-DXyCM6zP.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Printer.es-DXyCM6zP.js",
+      "bytes": 3017,
+      "sha256": "bb57e2406eb85ba1158212693b4c32c499c7fd82d0a4167b3d598bc0cb34708a"
+    },
+    {
+      "path": "assets/document-frame-C-wvHVzp.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/document-frame-C-wvHVzp.js",
+      "bytes": 291,
+      "sha256": "1dbcdd3d395c36353aeaf529de1782dab6ae74dda224b54cc5f69af7cae0f846"
+    },
+    {
+      "path": "assets/payment-form-BHMx5Bto.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/payment-form-BHMx5Bto.js",
+      "bytes": 6890,
+      "sha256": "9237febb9d75cb2d63c7ab4433f85d340d03f2c33d2702f30e556c8f0f75c2c0"
+    },
+    {
+      "path": "assets/payments-Bn8sUJbm.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/payments-Bn8sUJbm.js",
+      "bytes": 10116,
+      "sha256": "84aa2c3147b4c51937617745d4fb9ebf923494cd0f95cf57feddc7d9c3ac9b9d"
+    },
+    {
+      "path": "assets/client-funds-BZKRklx-.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/client-funds-BZKRklx-.js",
+      "bytes": 12679,
+      "sha256": "cb9767b9d7e4e621a429efc7989b3b4cd3cb2fa3e02538c50bab59fec253fa82"
+    },
+    {
+      "path": "assets/commissions-CnhWJeX8.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/commissions-CnhWJeX8.js",
+      "bytes": 14059,
+      "sha256": "4336b0b24ec0352ac6986f9aad84ed124712c41d9e74b536108a38240f9b3e4e"
+    },
+    {
+      "path": "assets/payees-BOCwjOaV.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/payees-BOCwjOaV.js",
+      "bytes": 6444,
+      "sha256": "592d231cc35aaf1fc0a77fff7bc8b70bb768496e4c26367ace2651992ae74146"
+    },
+    {
+      "path": "assets/expenses-BNZpQs8-.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/expenses-BNZpQs8-.js",
+      "bytes": 32493,
+      "sha256": "69de6fc13c65c743854a724e2a2f3ea1701045388f88cac95587f289fd34683a"
+    },
+    {
+      "path": "assets/expense-panel-scfv7CqP.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/expense-panel-scfv7CqP.js",
+      "bytes": 18257,
+      "sha256": "d8220b4bd5a2ddee74120ab8c3344b3668d2885d5a944433b39b637c926d81e3"
+    },
+    {
+      "path": "assets/Prohibit.es-B19WlZ0U.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Prohibit.es-B19WlZ0U.js",
+      "bytes": 2028,
+      "sha256": "e16bd3f83371d4afc0c2fbbe860cf5728a0a6c1b54b2da8282439cd13187a496"
+    },
+    {
+      "path": "assets/approvals-BNpveuzo.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/approvals-BNpveuzo.js",
+      "bytes": 5513,
+      "sha256": "6d181987ba34599b55b88400dcf6157c1a6c72ea7a3c999cde3f6ab576ce72d0"
+    },
+    {
+      "path": "assets/recurring-DXTMXILf.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/recurring-DXTMXILf.js",
+      "bytes": 16064,
+      "sha256": "18fe57e3b3aa0ffa739b027bee0efb853dcc51d0c698fe8cf57a4b19f26084a8"
+    },
+    {
+      "path": "assets/salaries-CurXyOCd.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/salaries-CurXyOCd.js",
+      "bytes": 10815,
+      "sha256": "fbd64852c1f28727ba95efb26fd1cb29c547bbc7b5dfc34e41e3ed9c6d394d4f"
+    },
+    {
+      "path": "assets/cash-or-bank-VIyX7I0i.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/cash-or-bank-VIyX7I0i.js",
+      "bytes": 535,
+      "sha256": "b270adcb76b3f315961f258a67c2f8554eb4c9eddacab6e3139e27baac7765a3"
+    },
+    {
+      "path": "assets/bank-ledger-BVe2es2p.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/bank-ledger-BVe2es2p.js",
+      "bytes": 1194,
+      "sha256": "aebc67b833079c5ba8a2b4301ca013b0f760f35b4c922e5ae22fed284711e286"
+    },
+    {
+      "path": "assets/_bankAccountId-g7sNmHxm.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/_bankAccountId-g7sNmHxm.js",
+      "bytes": 11661,
+      "sha256": "e361f4baced4a477723c3dc39b788a5ca5fc3f8511c481f15fa3cf958967122f"
+    },
+    {
+      "path": "assets/cash-BKHcCzkr.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/cash-BKHcCzkr.js",
+      "bytes": 9618,
+      "sha256": "0cc72dde6e42b42b4c4b6614140982ed2003add45bda5277e72bd11d9fc2c5f8"
+    },
+    {
+      "path": "assets/movements-oeZra5ql.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/movements-oeZra5ql.js",
+      "bytes": 7754,
+      "sha256": "980d3d171b3e64270dd1cb8ab5745195d2b0a51e66e6fe968eb7dbe5bfc3e1c2"
+    },
+    {
+      "path": "assets/movement-sheet-DjSC5dw8.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/movement-sheet-DjSC5dw8.js",
+      "bytes": 5879,
+      "sha256": "3bca0e49058d50a9783afe8b1b18a137b2d7aff11a6970802564eec5a0ed7449"
+    },
+    {
+      "path": "assets/billing-parties-fnKC2Uha.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/billing-parties-fnKC2Uha.js",
+      "bytes": 15652,
+      "sha256": "c71bdd996a21f1f3d7fbb43ba83848fd6aa38a042283be1bc12e458fde2db06c"
+    },
+    {
+      "path": "assets/bank-accounts-Dd3kfy_l.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/bank-accounts-Dd3kfy_l.js",
+      "bytes": 19480,
+      "sha256": "0ad70c2d10b5b2a3bcd4ddda2501ecaecfccdd29b899cad7b8cfc2cf75531b72"
+    },
+    {
+      "path": "assets/starting-balances-DIX4XubY.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/starting-balances-DIX4XubY.js",
+      "bytes": 6821,
+      "sha256": "9aed0fc241c3fb5f54f42d39562e9ee74ff808073d14cbff882ac9b7bc4312b8"
+    },
+    {
+      "path": "assets/vat-CjSRLEnQ.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/vat-CjSRLEnQ.js",
+      "bytes": 14403,
+      "sha256": "ac3b041ba45eff3fe47a6e5405d8cbdc8ba7b69db9d7ec9b7feff2e3e89cf08c"
+    },
+    {
+      "path": "assets/hr-0STepK_Y.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/hr-0STepK_Y.js",
+      "bytes": 52200,
+      "sha256": "8312293a398900450e30ea8776a4e96403692a40d90cc6a9187af0972e76d5ba"
+    },
+    {
+      "path": "assets/sensitive-query-BpAE54UD.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/sensitive-query-BpAE54UD.js",
+      "bytes": 61,
+      "sha256": "62dfe926a9e1caaeaa25f1f14baf4c960ef458ac6d883aa89bdc119647c867b0"
+    },
+    {
+      "path": "assets/leave-section-ukeabgIf.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/leave-section-ukeabgIf.js",
+      "bytes": 11362,
+      "sha256": "c1133c1b08036b3918e9c142e8aa52d28f886fbfe21b75656f1af054c17b36b7"
+    },
+    {
+      "path": "assets/leave-queries-g32x3w7L.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/leave-queries-g32x3w7L.js",
+      "bytes": 2717,
+      "sha256": "6ba4da66c067871e9b084c953a0d66f09da9a320f2b0b6fdf8079b7ac92b4948"
+    },
+    {
+      "path": "assets/leave-BW29KV4o.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/leave-BW29KV4o.js",
+      "bytes": 6664,
+      "sha256": "e9eba48e4fcd84d0a4024bafe391c44eec90c2fbe67c08aefe325f32b9f5fbcd"
+    },
+    {
+      "path": "assets/my-leave-3cpsHZQw.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/my-leave-3cpsHZQw.js",
+      "bytes": 12537,
+      "sha256": "f5f1c2dafcea09c19f4a285f88e58c383bc5f2a5e5987e0cc9dd5304c0dc0786"
+    },
+    {
+      "path": "assets/settings-CPShCVel.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/settings-CPShCVel.js",
+      "bytes": 19301,
+      "sha256": "712a9faba299e69230aecab4988172b9ed8d938145f64e6b15ef2f3482eef3a6"
+    },
+    {
+      "path": "assets/users-Dd7K8H9P.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/users-Dd7K8H9P.js",
+      "bytes": 12539,
+      "sha256": "d0ecd98df3b38d411142f0dd7f40bdb96d632979d7836aaa3fe50315dff5fde3"
+    },
+    {
+      "path": "assets/company-CMfa37TE.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/company-CMfa37TE.js",
+      "bytes": 9210,
+      "sha256": "f84384feaa2d971a105b887b39dc6fc3214c90917274ca5a328efe4346699a34"
+    },
+    {
+      "path": "assets/agents-NN5Kg6Ho.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/agents-NN5Kg6Ho.js",
+      "bytes": 21219,
+      "sha256": "06b443fabba842f3ee7f64c7068fdbdcb2d866efe2bdbefbe20707ee3f7f7070"
+    },
+    {
+      "path": "assets/labels-6Giu3oug.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/labels-6Giu3oug.js",
+      "bytes": 152,
+      "sha256": "0d6fb3d714815d49479d7a6480ef6808531c7c5d29cda8635a56c999a38d19a7"
+    },
+    {
+      "path": "assets/finance-CH8twDgy.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/finance-CH8twDgy.js",
+      "bytes": 9614,
+      "sha256": "abbf002d2c9e900a9494803cc4849e0018a4e8b4854dc513144b6f594910a46c"
+    },
+    {
+      "path": "assets/ai-BnngP_jF.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/ai-BnngP_jF.js",
+      "bytes": 23970,
+      "sha256": "d1b41c7f41c5e419df12efbc8bb6ca2668445ed29a34880e1860de04de624171"
+    },
+    {
+      "path": "assets/queries-DQJtTnOQ.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/queries-DQJtTnOQ.js",
+      "bytes": 1530,
+      "sha256": "3243a5fe1c4073be36335d97554c70c408cd5a78e10d9bea8e40dea2c5529240"
+    },
+    {
+      "path": "assets/usage-DyxJu8OD.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/usage-DyxJu8OD.js",
+      "bytes": 7268,
+      "sha256": "1b865c2ff008989e9e526e95635290ddbd432317b622940e8035150146fc9c20"
+    },
+    {
+      "path": "assets/whatsapp-BYpl10s6.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/whatsapp-BYpl10s6.js",
+      "bytes": 34377,
+      "sha256": "7ce13b6959975fd11a68db468d02750793ead32cdbef6e1f060d4a4c3e4e7119"
+    },
+    {
+      "path": "assets/system-health-BXnZtoCm.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/system-health-BXnZtoCm.js",
+      "bytes": 16029,
+      "sha256": "d5a6fe4df619735722043e550d80b2da64e6bcfd56eaf4d377df70a849ec7165"
+    },
+    {
+      "path": "assets/sign-in-B0eJZpEE.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/sign-in-B0eJZpEE.js",
+      "bytes": 4871,
+      "sha256": "ec42c058e6e34f48663f33d0b49dc0f723e3d3d901cc25b057eed05edd4f2263"
+    },
+    {
+      "path": "assets/auth-CnxTMDAW.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/auth-CnxTMDAW.js",
+      "bytes": 423,
+      "sha256": "c248f3b8dc4859a5220465aa465434557c9b1d6949747311b7a52e7ac0a70381"
+    },
+    {
+      "path": "assets/two-factor-odIkIVLi.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/two-factor-odIkIVLi.js",
+      "bytes": 6376,
+      "sha256": "2cffed65147989a7c1857d91b9b5cc7e196e083db59c96800cc3682e2a045dc6"
+    },
+    {
+      "path": "assets/logo-mark-h32-BD-0DIp5.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-mark-h32-BD-0DIp5.png",
+      "bytes": 1585,
+      "sha256": "09ce9c921746f16d51d267cece3637bdd718bb3b2c339fda01269e6a859a18f5"
+    },
+    {
+      "path": "assets/logo-mark-h32-HMrWzciG.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-mark-h32-HMrWzciG.webp",
+      "bytes": 1066,
+      "sha256": "28053857279ca54f0062a9fd0fa775ef334a235e878417dc902805aa7d50157d"
+    },
+    {
+      "path": "assets/logo-mark-h96-NaNnEYx0.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-mark-h96-NaNnEYx0.png",
+      "bytes": 3464,
+      "sha256": "9943746dd78c3f0bbadb8546efcec1bd142ef750afff34b06f2d6f2723e80034"
+    },
+    {
+      "path": "assets/logo-mark-h96-YojGzh94.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-mark-h96-YojGzh94.webp",
+      "bytes": 3994,
+      "sha256": "e77efcbe8262626a1199d55a6858009d56377b4999e636175adc1853890b3e57"
+    },
+    {
+      "path": "assets/logo-lockup-onlight-w240-Dl0Rw5wn.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-onlight-w240-Dl0Rw5wn.png",
+      "bytes": 4821,
+      "sha256": "51701a6b518601175a4e35ce92bff540a40b0c7490691c532bcbcba9705f0c21"
+    },
+    {
+      "path": "assets/logo-lockup-onlight-w240-Drixl-uJ.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-onlight-w240-Drixl-uJ.webp",
+      "bytes": 6026,
+      "sha256": "f04362fe929b30cf95f3a806967c1e1ad0812892872a74cccb3b3b5ddd73657d"
+    },
+    {
+      "path": "assets/logo-lockup-onlight-w360-Bk2kTCSy.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-onlight-w360-Bk2kTCSy.png",
+      "bytes": 7384,
+      "sha256": "49d89cdada5f1e8067818129939c3db146f4d091be6f2438b87a9a8ad80fe788"
+    },
+    {
+      "path": "assets/logo-lockup-onlight-w360-D9PaFbY_.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-onlight-w360-D9PaFbY_.webp",
+      "bytes": 10154,
+      "sha256": "c21818da1c73cd0953a9ca417fe5c6022232b451f0979150117e6a87fc8677bb"
+    },
+    {
+      "path": "assets/logo-lockup-ondark-w240-DxjyEzzb.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-ondark-w240-DxjyEzzb.png",
+      "bytes": 4967,
+      "sha256": "697ecb3bff421714b463c40b17ba577b242409d273e990e17fa3597b693e73cb"
+    },
+    {
+      "path": "assets/logo-lockup-ondark-w240-Ki0P9IMq.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-ondark-w240-Ki0P9IMq.webp",
+      "bytes": 7500,
+      "sha256": "ffe1a84cd59b8bb26fe5e251d875b49f125a8bf6b4b11f4ce4032de1e8384c96"
+    },
+    {
+      "path": "assets/logo-lockup-ondark-w360-CUUzohzh.png",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-ondark-w360-CUUzohzh.png",
+      "bytes": 7741,
+      "sha256": "88a1c9e9bca8bd2a1ec6f0067c42084be4443a5c28c2fd7c7f69c72192b49017"
+    },
+    {
+      "path": "assets/logo-lockup-ondark-w360-tcWB-02s.webp",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/logo-lockup-ondark-w360-tcWB-02s.webp",
+      "bytes": 12412,
+      "sha256": "5775c2e51939c6794d82eb16392317c75b7acd1524de5b26834b7cd7ff8c4361"
+    },
+    {
+      "path": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+    },
+    {
+      "path": "sw.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/sw.js",
+      "bytes": 11488,
+      "sha256": "f2b777c1da8496474cd6fe13c5a60c970bd82faf8a084f0dab0beea819829801"
+    },
+    {
+      "path": "assets/Inter-latin-wght-Dx4kXJAl.woff2",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/Inter-latin-wght-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "assets/InterDisplay-latin-opsz-BwkfbSeq.woff2",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/InterDisplay-latin-opsz-BwkfbSeq.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+    },
+    {
+      "path": "assets/pipeline-CG0rGMGc.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/pipeline-CG0rGMGc.js",
+      "bytes": 55529,
+      "sha256": "d7bf3ed2ce0601a732f9ec40a2b710017246c87e8380a938c55e840683268f8c"
+    },
+    {
+      "path": "assets/browser-DfYHeeW3.js",
+      "url": "https://pe-crm-preview.ceo-eb8.workers.dev/assets/browser-DfYHeeW3.js",
+      "bytes": 23467,
+      "sha256": "196465751bb4db4318bbd9c45b5459e31ee3bacadb305cef353ca3576f9c4e90"
+    }
+  ],
+  "errors": [],
+  "backend_included": false,
+  "total_bytes": 2829675
+}

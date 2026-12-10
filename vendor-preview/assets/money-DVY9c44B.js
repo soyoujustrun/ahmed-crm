@@ -1,0 +1,1 @@
+import"./src-BswlubZb.js";import{In as e,Xn as t}from"./api-Bjw-7XAh.js";import{n}from"./format-aed-P6WABmXW.js";var r=t();function i({fils:t,signed:i=!1,className:a}){let o=n(t,{plus:i});return(0,r.jsx)(`span`,{className:e(`tabular-nums`,a),children:o})}export{i as t};

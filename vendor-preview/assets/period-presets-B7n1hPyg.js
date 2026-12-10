@@ -1,0 +1,1 @@
+import"./src-BswlubZb.js";import{hn as e,kt as t}from"./api-Bjw-7XAh.js";var n=[`this_month`,`last_month`,`this_quarter`,`last_quarter`,`this_year`];function r(r,i=n){return i.map(n=>({id:n,label:t(`period.preset.${n}`),...e(n,r)}))}export{r as t};

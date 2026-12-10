@@ -1,0 +1,36 @@
+# ahmed-crm
+
+Local frontend investigation and backend reconstruction for Premium Edge OS.
+
+Target: **soyoujustrun/ahmed-crm**, private. No live credentials, session cookies, production database or email attachment is included.
+
+## Run locally
+
+Requires Python 3.9 or newer; no package installation is needed.
+
+```sh
+python3 scripts/serve_local.py
+```
+
+Open http://127.0.0.1:8765. The server binds only to loopback. It serves the captured frontend with a synthetic Local Inspector account and selected empty read fixtures. It blocks all mutation methods, does not proxy requests, and sets a Content Security Policy that blocks external network connections and service workers.
+
+**This is an inspection harness, not a completed replacement CRM.** Unsupported API routes return HTTP 501. Realtime shows offline because the harness does not implement WebSockets. Forms do not save. Some screens need additional inferred contracts before they can render. Authentication is synthetic and unsuitable for deployment.
+
+## Contents
+
+- `vendor-preview/`: public compiled frontend files, fonts and branding assets, with capture provenance and SHA-256 hashes. This is not the original frontend source repository.
+- `scripts/capture_frontend.py`: same-origin static-asset capture without authentication or API requests. It reuses existing captured files; remove the snapshot only when intentionally taking a fresh capture.
+- `scripts/serve_local.py`: isolated local read-only harness.
+- `scripts/test_local.py`: artifact integrity and HTTP isolation tests.
+- [Scope comparison](docs/scope-comparison.md): observed preview versus proposal, with unverified areas called out.
+- [Backend blueprint](docs/backend-blueprint.md): proposed entities, invariants and implementation sequence.
+- [API reference inventory](docs/api-contract-inventory.json): static API path strings and surrounding client code. Composed paths require further resolution.
+- [Source handover checklist](docs/source-handover.md): optional vendor materials that would reduce uncertainty.
+
+## Validate
+
+```sh
+python3 scripts/test_local.py
+```
+
+The capture does not recover server code, original TypeScript, database migrations, source history or hosting-account ownership. A new backend must be implemented and verified against explicit requirements. The original compiled assets are retained as a baseline; local behavior is supplied separately by the harness.

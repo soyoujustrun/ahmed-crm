@@ -1,0 +1,1025 @@
+{
+  "basis": "Static strings in public compiled frontend; not verified server routes. Constants and composed paths may require manual resolution.",
+  "references": [
+    {
+      "path_template": "/api/finance/einvoice/${e.id}/xml",
+      "module": "_invoiceId-C9jRKVLc.js",
+      "offset": 10183,
+      "context": "atus===`accepted`)&&(0,J.jsx)(M,{size:`sm`,icon:L,variant:`secondary`,asChild:!0,children:(0,J.jsx)(`a`,{href:`/api/finance/einvoice/${e.id}/xml`,children:i(`einvoice.xml`)})})]})]})}function Q({label:e,testId:t,children:n}){return(0,J.jsxs)(`div`,{className:`flex min-h-10 items-cente"
+    },
+    {
+      "path_template": "/api/invoices/${_.id}/print",
+      "module": "_invoiceId-C9jRKVLc.js",
+      "offset": 14732,
+      "context": "ces.action.pdf`)}),(0,J.jsx)(M,{size:`sm`,icon:ie,variant:`secondary`,asChild:!0,children:(0,J.jsx)(`a`,{href:`/api/invoices/${_.id}/print`,target:`_blank`,rel:`noopener noreferrer`,children:i(`invoices.action.print`)})}),t&&!b&&_.status!==`void`&&_.kind!==`proforma`&&(0,J.jsx)("
+    },
+    {
+      "path_template": "/api/agents",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5303,
+      "context": "ey:r,onRowActivate:i,loading:t,rowHeight:64,empty:s})})}function ge(e){return r({queryKey:D,queryFn:()=>d.get(`/api/agents`),enabled:e})}function _e(e){return r({queryKey:O,queryFn:async()=>(await d.get(`/api/leads-settings`)).settings,enabled:e})}function ve(){l"
+    },
+    {
+      "path_template": "/api/leads-settings",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5396,
+      "context": "ueryFn:()=>d.get(`/api/agents`),enabled:e})}function _e(e){return r({queryKey:O,queryFn:async()=>(await d.get(`/api/leads-settings`)).settings,enabled:e})}function ve(){let e=a(),t=()=>{e.invalidateQueries({queryKey:D}),e.invalidateQueries({queryKey:A})};return{create:J("
+    },
+    {
+      "path_template": "/api/agents",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5579,
+      "context": "=>{e.invalidateQueries({queryKey:D}),e.invalidateQueries({queryKey:A})};return{create:J({mutationFn:e=>d.post(`/api/agents`,e),onSettled:t}),update:J({mutationFn:({userId:e,expectedUpdatedAt:t,...n})=>d.patch(`/api/agents/${e}`,{expectedUpdatedAt:t,...n}),onSettl"
+    },
+    {
+      "path_template": "/api/agents/${e}",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5678,
+      "context": ":e=>d.post(`/api/agents`,e),onSettled:t}),update:J({mutationFn:({userId:e,expectedUpdatedAt:t,...n})=>d.patch(`/api/agents/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),remove:J({mutationFn:({userId:e})=>d.delete(`/api/agents/${e}`),onSettled:t})}}function ye(){let "
+    },
+    {
+      "path_template": "/api/agents/${e}",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5783,
+      "context": "atch(`/api/agents/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),remove:J({mutationFn:({userId:e})=>d.delete(`/api/agents/${e}`),onSettled:t})}}function ye(){let e=a();return J({mutationFn:e=>d.put(`/api/leads-settings`,e),onSuccess:({settings:t})=>e.setQueryData(O,t"
+    },
+    {
+      "path_template": "/api/leads-settings",
+      "module": "agents-NN5Kg6Ho.js",
+      "offset": 5872,
+      "context": "userId:e})=>d.delete(`/api/agents/${e}`),onSettled:t})}}function ye(){let e=a();return J({mutationFn:e=>d.put(`/api/leads-settings`,e),onSuccess:({settings:t})=>e.setQueryData(O,t),onSettled:()=>{e.invalidateQueries({queryKey:O}),e.invalidateQueries({queryKey:D})}})}var "
+    },
+    {
+      "path_template": "/api/auth",
+      "module": "api-Bjw-7XAh.js",
+      "offset": 373520,
+      "context": "table`],Ju=[`live`,`cache`,`curated`];function Yu(e,t){return typeof t==`string`&&e.includes(t)?t:null}var Xu=`/api/auth`,Zu=`/api/me`,Qu=`pe-build-mx383yox-t8pweg`,$u=`x-pe-build`,ed=`unauthenticated.session_expired.forbidden.no_membership.two_factor_required."
+    },
+    {
+      "path_template": "/api/me",
+      "module": "api-Bjw-7XAh.js",
+      "offset": 373535,
+      "context": "ve`,`cache`,`curated`];function Yu(e,t){return typeof t==`string`&&e.includes(t)?t:null}var Xu=`/api/auth`,Zu=`/api/me`,Qu=`pe-build-mx383yox-t8pweg`,$u=`x-pe-build`,ed=`unauthenticated.session_expired.forbidden.no_membership.two_factor_required.two_factor_ch"
+    },
+    {
+      "path_template": "/api/me/trust-device",
+      "module": "auth-CnxTMDAW.js",
+      "offset": 275,
+      "context": "function i(r,i=n()){let a=null;try{a=i.getItem(t)}catch{a=null}let o=!1;try{a===`true`&&(await(r??(()=>e.post(`/api/me/trust-device`,{},{auth:`probe`})))(),o=!0)}catch{o=!1}finally{try{i.removeItem(t)}catch{}}return o}var a=`sign-in`;export{i as n,r,a as t};"
+    },
+    {
+      "path_template": "/api/clients/${e}/end",
+      "module": "client-file-BZhsJs8V.js",
+      "offset": 16094,
+      "context": "ll)}function _t(){let e=o();return K({mutationFn:({contactId:e,endedOn:t,note:n,expectedUpdatedAt:r})=>p.post(`/api/clients/${e}/end`,{endedOn:t,expectedUpdatedAt:r,...n.trim()?{note:n.trim()}:{}}),onSuccess:t=>e.setQueryData(R.file(t.contactId),t),onSettled:(t,n,r)=>{e.in"
+    },
+    {
+      "path_template": "/api/clients/${e}/kyc",
+      "module": "client-file-BZhsJs8V.js",
+      "offset": 21990,
+      "context": "ction===e&&x(b,n,t))}function Dt(e,t){let n=C(b,e);return n!==void 0&&re(n,t)}var Ot=e=>`kyc-field-${e}`,Q=e=>`/api/clients/${e}/kyc`,kt={summary:e=>[...Je.clientKyc,e]};function At(e){return i({queryKey:kt.summary(e),queryFn:()=>p.get(Q(e))})}function jt(e,t=[]){return p."
+    },
+    {
+      "path_template": "/api/clients/${e}/payments",
+      "module": "client-file-BZhsJs8V.js",
+      "offset": 33423,
+      "context": "=>o(null)})]})}var Bt=e=>[`client-payments`,e];function Vt(e,t=!0){return i({queryKey:Bt(e),queryFn:()=>p.get(`/api/clients/${e}/payments`),enabled:t})}function Ht(e,t){return we(e,t)}function Ut(e){if(e===null)return null;let t=He.find(t=>t===e);return t?Me(t):e}var Wt=e=>{let"
+    },
+    {
+      "path_template": "/api/settings/company",
+      "module": "company-CMfa37TE.js",
+      "offset": 709,
+      "context": "Ce7E2Qo3.js\";import{a as A,n as j}from\"./session-B0yFDkEE.js\";var M=e(i(),1),N=n(),P=[`settings`,`company`],F=`/api/settings/company`,I=Array.from({length:m.bounds.fiscalYearStartMonth.max-m.bounds.fiscalYearStartMonth.min+1},(e,t)=>{let n=m.bounds.fiscalYearStartMonth.min"
+    },
+    {
+      "path_template": "/api/clients/id-read",
+      "module": "contacts-C2m_czee.js",
+      "offset": 1794,
+      "context": "ng_type`:O(e)}function De(e,t){let n=new FormData;return t!==`auto`&&n.set(`kind`,t),n.set(`file`,e),c.upload(`/api/clients/id-read`,n)}function Oe({open:e,onOpenChange:t,onCreated:n}){let{toast:i}=H(),s=r(),c=W(),[l,u]=(0,Y.useState)(`auto`),[p,m]=(0,Y.useState)(null),[h"
+    },
+    {
+      "path_template": "/api/deals/similar?${e.toString()}",
+      "module": "deal-form-CwLmHHVp.js",
+      "offset": 2608,
+      "context": "Fn:async()=>{let e=new URLSearchParams({projectName:i,unitRef:a});return r&&e.set(`excludeId`,r),(await c.get(`/api/deals/similar?${e.toString()}`)).rows},enabled:i!==``&&a!==``,staleTime:3e4})}var M=e({DealForm:()=>R}),N=E.filter(e=>e!==`date`);function P(e,t=350){let[n,r]=(0,D.useSta"
+    },
+    {
+      "path_template": "/api/digest/${i}",
+      "module": "digest-Co4lrWtm.js",
+      "offset": 900,
+      "context": "(e,`digest.read`),[i,j]=(0,O.useState)(null),M=g(),N=r(),{toast:P}=S(),F=t({queryKey:A(i),queryFn:()=>l.get(i?`/api/digest/${i}`:`/api/digest/latest`),enabled:n,placeholderData:d}),I=f({mutationFn:e=>l.put(`/api/digest/optout`,{optOut:e}),onMutate:async e=>{await N.ca"
+    },
+    {
+      "path_template": "/api/digest/latest",
+      "module": "digest-Co4lrWtm.js",
+      "offset": 919,
+      "context": "i,j]=(0,O.useState)(null),M=g(),N=r(),{toast:P}=S(),F=t({queryKey:A(i),queryFn:()=>l.get(i?`/api/digest/${i}`:`/api/digest/latest`),enabled:n,placeholderData:d}),I=f({mutationFn:e=>l.put(`/api/digest/optout`,{optOut:e}),onMutate:async e=>{await N.cancelQueries({queryKey"
+    },
+    {
+      "path_template": "/api/digest/optout",
+      "module": "digest-Co4lrWtm.js",
+      "offset": 996,
+      "context": "n:()=>l.get(i?`/api/digest/${i}`:`/api/digest/latest`),enabled:n,placeholderData:d}),I=f({mutationFn:e=>l.put(`/api/digest/optout`,{optOut:e}),onMutate:async e=>{await N.cancelQueries({queryKey:[`digest`]}),N.setQueriesData({queryKey:[`digest`]},t=>t&&{...t,optOut:e})},"
+    },
+    {
+      "path_template": "/api/digest/test",
+      "module": "digest-Co4lrWtm.js",
+      "offset": 1347,
+      "context": "le:c(e),tone:`danger`}),onSettled:()=>N.invalidateQueries({queryKey:[`digest`]})}),L=f({mutationFn:()=>l.post(`/api/digest/test`),onSuccess:()=>P({title:o(`digest.testQueued`),tone:`success`}),onError:e=>{e instanceof u&&e.status===429?P({title:o(`digest.testLimited`)"
+    },
+    {
+      "path_template": "/api/expenses",
+      "module": "expense-panel-scfv7CqP.js",
+      "offset": 1284,
+      "context": "rt{t as ae}from\"./NotePencil.es-DycvzJVg.js\";import{t as I}from\"./upload-picker-D1ZC7abP.js\";var L=e(o(),1),R=`/api/expenses`,z={scope:P.expenses,list:e=>[...P.expenses,`list`,e],detail:e=>[...P.expenses,`detail`,e],approvals:[...P.expenses,`approvals`]};function o"
+    },
+    {
+      "path_template": "/api/deals${e.trim()?",
+      "module": "expenses-BNZpQs8-.js",
+      "offset": 20235,
+      "context": "`expenses.field.dealPlaceholder`),selectedLabel:l(`expenses.field.dealSelected`),search:async e=>(await d.get(`/api/deals${e.trim()?`?q=${encodeURIComponent(e.trim())}`:``}`)).rows.slice(0,20).map(e=>({value:e.id,label:e.reference,hint:[e.buyerName,e.projectName].filter(Bo"
+    },
+    {
+      "path_template": "/api/finance/settings",
+      "module": "finance-CH8twDgy.js",
+      "offset": 858,
+      "context": "e,t){let n=k(e);return n===``||t&&n===k(t)||A(n)?null:s(`error.invalid_iban`)}var I=i(),L=t.financeSettings,R=`/api/finance/settings`,z=e=>({terms:String(e.defaultTermsDays),bankName:e.bankDetails?.bankName??``,accountName:e.bankDetails?.accountName??``,iban:O(e.bankDetail"
+    },
+    {
+      "path_template": "/api/finance/dashboard",
+      "module": "finance-VK5NMjHS.js",
+      "offset": 1061,
+      "context": "s R}from\"./queries-CaomWhqU.js\";var z=j.financeDashboard;function B(e){return i({queryKey:z,queryFn:()=>s.get(`/api/finance/dashboard`),enabled:e,refetchInterval:3e5})}var V=a();function H(e){return[{id:`overdueInvoices`,icon:p,label:`finance.dash.overdueInvoices`,value:e.o"
+    },
+    {
+      "path_template": "/api/hr",
+      "module": "hr-0STepK_Y.js",
+      "offset": 2966,
+      "context": "emiratesIdExpiry`,`passportExpiry`,`visaExpiry`,`visaSponsor`,`labourCardExpiry`,`brn`,`brnExpiry`,`notes`],J=`/api/hr`;function Qe(e,t){let n=new URLSearchParams;e.status&&n.set(`status`,e.status),e.q&&n.set(`q`,e.q),t&&n.set(`cursor`,t);let r=n.toString();r"
+    },
+    {
+      "path_template": "/api/hr/files/${t.id}/read",
+      "module": "hr-0STepK_Y.js",
+      "offset": 18170,
+      "context": "ast:r}=H(),i=o(),a=Oe(ye),[s,c]=(0,K.useState)(new Set),[l,p]=(0,K.useState)(null),m=W({mutationFn:()=>f.post(`/api/hr/files/${t.id}/read`,{}),onSuccess:e=>c(Rt(e))}),h=W({mutationFn:t=>f.patch(`/api/hr/employees/${e.id}`,t),onSuccess:e=>{i.setQueryData(q.employee(e.id),e),i.in"
+    },
+    {
+      "path_template": "/api/hr/employees/${e.id}",
+      "module": "hr-0STepK_Y.js",
+      "offset": 18254,
+      "context": "=W({mutationFn:()=>f.post(`/api/hr/files/${t.id}/read`,{}),onSuccess:e=>c(Rt(e))}),h=W({mutationFn:t=>f.patch(`/api/hr/employees/${e.id}`,t),onSuccess:e=>{i.setQueryData(q.employee(e.id),e),i.invalidateQueries({queryKey:q.employeeLists}),i.removeQueries({queryKey:q.sensitive(e"
+    },
+    {
+      "path_template": "/api/hr/files/read-new",
+      "module": "hr-0STepK_Y.js",
+      "offset": 42722,
+      "context": "lication/pdf`;function gn(e,t){let n=new FormData;return t!==`auto`&&n.set(`kind`,t),n.set(`file`,e),f.upload(`/api/hr/files/read-new`,n)}function _n({open:e,onOpenChange:t,canPay:n,canSensitive:r,onCreated:i}){let{toast:a}=H(),s=o(),[c,l]=(0,K.useState)(`auto`),[f,p]=(0,K."
+    },
+    {
+      "path_template": "/api/leads/imports",
+      "module": "import-C-hpRrCW.js",
+      "offset": 1147,
+      "context": "anyOf??[],i=r[0];return i!==void 0&&!r.some(t=>e[t])&&n.push(i),n}var W=new Set(f),G=[...t.leads,`imports`],K=`/api/leads/imports`,q={upload:e=>{if(e.file){let t=new FormData;return t.set(`file`,e.file),p.upload(K,t)}return p.post(K,{pastedText:e.pastedText??``})},recen"
+    },
+    {
+      "path_template": "/api/notifications/push-key",
+      "module": "index-DxqzxySP.js",
+      "offset": 407048,
+      "context": "c(){return Jc({env:qc(),requestPermission:()=>Notification.requestPermission(),fetchKey:async()=>(await w.get(`/api/notifications/push-key`)).publicKey,subscribe:async e=>{let t=await navigator.serviceWorker.ready;return Yc(await t.pushManager.getSubscription()??await t.pushMana"
+    },
+    {
+      "path_template": "/api/notifications/push-subscriptions",
+      "module": "index-DxqzxySP.js",
+      "offset": 407306,
+      "context": "n()??await t.pushManager.subscribe({userVisibleOnly:!0,applicationServerKey:e}))},save:async e=>{await w.post(`/api/notifications/push-subscriptions`,e)}})}async function Zc(e){let t=null;try{t=await e.current()}catch{return}if(t){try{await e.remove(t.endpoint)}catch{}try{await t.unsubscr"
+    },
+    {
+      "path_template": "/api/notifications/push-subscriptions",
+      "module": "index-DxqzxySP.js",
+      "offset": 407895,
+      "context": "vigator.serviceWorker.getRegistration())?.pushManager.getSubscription()??null,remove:async e=>{await w.delete(`/api/notifications/push-subscriptions`,{endpoint:e},{auth:`probe`})}})}function el(e,t,n=null){return Kc(e)?`install_first`:!e.hasNotification||!e.hasServiceWorker||!e.hasPushMan"
+    },
+    {
+      "path_template": "/api/client-errors",
+      "module": "index-DxqzxySP.js",
+      "offset": 415616,
+      "context": "l+=1;let r={message:Ul(n.message,zl),path:location.pathname};n.stack&&(r.stack=Ul(n.stack,Bl)),(t??(e=>w.post(`/api/client-errors`,e,{auth:`probe`})))(r).catch(()=>{})}catch{}}function Jl(e=window,t){let n=e=>{ql(e,t)},r=e=>{ql(e.reason,t)};return e.addEventListener(`er"
+    },
+    {
+      "path_template": "/api/assistant/conversations${e?",
+      "module": "index-DxqzxySP.js",
+      "offset": 416232,
+      "context": "tions:e=>[`assistant`,`actions`,e]};function Ql(){return zt({queryKey:Zl.chats,queryFn:({pageParam:e})=>w.get(`/api/assistant/conversations${e?`?cursor=${encodeURIComponent(e)}`:``}`),initialPageParam:``,getNextPageParam:e=>e.nextCursor??void 0,staleTime:0})}function $l(){let e=g();r"
+    },
+    {
+      "path_template": "/api/assistant/conversations/${encodeURIComponent(e.id)}",
+      "module": "index-DxqzxySP.js",
+      "offset": 416438,
+      "context": "tNextPageParam:e=>e.nextCursor??void 0,staleTime:0})}function $l(){let e=g();return Bt({mutationFn:e=>w.patch(`/api/assistant/conversations/${encodeURIComponent(e.id)}`,{title:e.title,expectedUpdatedAt:e.expectedUpdatedAt}),onSuccess:()=>e.invalidateQueries({queryKey:Zl.chats})})}function eu(){let e=g();ret"
+    },
+    {
+      "path_template": "/api/assistant/conversations/${encodeURIComponent(e)}",
+      "module": "index-DxqzxySP.js",
+      "offset": 416667,
+      "context": "cess:()=>e.invalidateQueries({queryKey:Zl.chats})})}function eu(){let e=g();return Bt({mutationFn:e=>w.delete(`/api/assistant/conversations/${encodeURIComponent(e)}`),onSuccess:()=>{e.invalidateQueries({queryKey:Zl.chats}),e.invalidateQueries({queryKey:[`assistant`,`actions`]})}})}function tu(e){return z"
+    },
+    {
+      "path_template": "/api/assistant/actions${r?",
+      "module": "index-DxqzxySP.js",
+      "offset": 417022,
+      "context": ">{let n=new URLSearchParams;e!==`all`&&n.set(`status`,e),t&&n.set(`cursor`,t);let r=n.toString();return w.get(`/api/assistant/actions${r?`?${r}`:``}`)},initialPageParam:``,getNextPageParam:e=>e.nextCursor??void 0,staleTime:0})}function nu(e){return u({queryKey:Zl.conversation(e"
+    },
+    {
+      "path_template": "/api/assistant/conversations/${encodeURIComponent(e)}/messages",
+      "module": "index-DxqzxySP.js",
+      "offset": 417218,
+      "context": "xtCursor??void 0,staleTime:0})}function nu(e){return u({queryKey:Zl.conversation(e??`none`),queryFn:()=>w.get(`/api/assistant/conversations/${encodeURIComponent(e)}/messages`),enabled:e!==null,staleTime:0})}function ru(){return w.post(`/api/assistant/conversations`,{})}function iu(e){let t=g();return Bt({mutation"
+    },
+    {
+      "path_template": "/api/assistant/conversations",
+      "module": "index-DxqzxySP.js",
+      "offset": 417343,
+      "context": "/conversations/${encodeURIComponent(e)}/messages`),enabled:e!==null,staleTime:0})}function ru(){return w.post(`/api/assistant/conversations`,{})}function iu(e){let t=g();return Bt({mutationFn:e=>w.post(`/api/assistant/actions/${encodeURIComponent(e)}/confirm`),onSuccess:({action:"
+    },
+    {
+      "path_template": "/api/assistant/actions/${encodeURIComponent(e)}/confirm",
+      "module": "index-DxqzxySP.js",
+      "offset": 417435,
+      "context": "u(){return w.post(`/api/assistant/conversations`,{})}function iu(e){let t=g();return Bt({mutationFn:e=>w.post(`/api/assistant/actions/${encodeURIComponent(e)}/confirm`),onSuccess:({action:n})=>{if(n.status===`confirmed`)for(let e of n.result?.changed??[])Yl(t,e);e(n)},onError:t=>{let n=t instanceof ge?au(t"
+    },
+    {
+      "path_template": "/api/assistant/actions/${encodeURIComponent(e)}/cancel",
+      "module": "index-DxqzxySP.js",
+      "offset": 417817,
+      "context": "null;return t&&typeof t==`object`&&typeof t.id==`string`?t:null}function W(e){return Bt({mutationFn:e=>w.post(`/api/assistant/actions/${encodeURIComponent(e)}/cancel`),onSuccess:({action:t})=>e(t)})}async function ou(e,t){let n=new FormData;n.append(`file`,e,t);let r=await w.upload(`/api/assistant/uploads"
+    },
+    {
+      "path_template": "/api/assistant/uploads",
+      "module": "index-DxqzxySP.js",
+      "offset": 417990,
+      "context": "cess:({action:t})=>e(t)})}async function ou(e,t){let n=new FormData;n.append(`file`,e,t);let r=await w.upload(`/api/assistant/uploads`,n);if(!r||typeof r.key!=`string`)throw new ge(200,`generic`,r);return r}var su=i(`assistant.action.status`,ye),cu={pending:Rt,executing:Ea,"
+    },
+    {
+      "path_template": "/api/assistant/conversations/${encodeURIComponent(e)}/messages",
+      "module": "index-DxqzxySP.js",
+      "offset": 442061,
+      "context": "ype)&&i.push(e)}catch{}}return{events:i,rest:r}}async function G(e,t,n,r){let i;try{i=await w.response(`POST`,`/api/assistant/conversations/${encodeURIComponent(e)}/messages`,t,{signal:n,accept:`text/event-stream`})}catch(e){if(n.aborted)return;throw e}let a=i.body?.getReader();if(!a)throw new le;let o=new TextDe"
+    },
+    {
+      "path_template": "/api/search?${new URLSearchParams({q:t})}",
+      "module": "index-DxqzxySP.js",
+      "offset": 447480,
+      "context": ",inbox:`inbox.use`};function rd(e){let t=e.trim();return u({queryKey:[`search`,e],queryFn:({signal:e})=>w.get(`/api/search?${new URLSearchParams({q:t})}`,{signal:e}),enabled:t.length>=2,placeholderData:ve})}var id={leads:`search.group.leads`,contacts:`search.group.contacts`,clients:`search.gr"
+    },
+    {
+      "path_template": "/api/inbox/counts",
+      "module": "index-DxqzxySP.js",
+      "offset": 476559,
+      "context": "es`],quickReplies:[`inbox`,`quick-replies`]};function Wd(e=!0){return u({queryKey:Ud.counts,queryFn:()=>w.get(`/api/inbox/counts`),enabled:e,staleTime:3e4})}function Gd({kind:e,placement:t=`rail`}){let n=Wd().data?.needsYou??0;return n===0?null:(0,N.jsx)(`span`,{\"data-"
+    },
+    {
+      "path_template": "/api/notifications?cursor=${encodeURIComponent(e)}",
+      "module": "index-DxqzxySP.js",
+      "offset": 479425,
+      "context": ":[]},i.push(a)),a.rows.push(t)}return i}function nf(){return zt({queryKey:$d,queryFn:({pageParam:e})=>w.get(e?`/api/notifications?cursor=${encodeURIComponent(e)}`:`/api/notifications`),initialPageParam:null,getNextPageParam:e=>e.nextCursor})}function rf(e){return Zt(e.kind)}function af(e){return j(e.k"
+    },
+    {
+      "path_template": "/api/notifications",
+      "module": "index-DxqzxySP.js",
+      "offset": 479478,
+      "context": "{return zt({queryKey:$d,queryFn:({pageParam:e})=>w.get(e?`/api/notifications?cursor=${encodeURIComponent(e)}`:`/api/notifications`),initialPageParam:null,getNextPageParam:e=>e.nextCursor})}function rf(e){return Zt(e.kind)}function af(e){return j(e.kind,Wt(e.params))}fun"
+    },
+    {
+      "path_template": "/api/notifications/read",
+      "module": "index-DxqzxySP.js",
+      "offset": 480665,
+      "context": "e.rows)??[],[r.data]),a=r.data?.pages[0]?.unread??0,o=(0,M.useMemo)(()=>tf(i),[i]),s=Bt({mutationFn:e=>w.post(`/api/notifications/read`,e),onMutate:async e=>{await n.cancelQueries({queryKey:$d});let t=n.getQueryData($d),r=new Date().toISOString();return n.setQueryData($d,t=>"
+    },
+    {
+      "path_template": "/api/agents/me",
+      "module": "index-DxqzxySP.js",
+      "offset": 489375,
+      "context": "`,`ar`,`hi`,`ur`,`ru`,`fr`,`zh`];function wf(){return u({queryKey:hf,queryFn:async()=>{try{return await w.get(`/api/agents/me`)}catch{return{profile:null}}},staleTime:3e4,retry:!1})}function Tf(){let e=g();return Bt({mutationFn:e=>w.patch(`/api/agents/me/status`,{st"
+    },
+    {
+      "path_template": "/api/agents/me/status",
+      "module": "index-DxqzxySP.js",
+      "offset": 489504,
+      "context": "atch{return{profile:null}}},staleTime:3e4,retry:!1})}function Tf(){let e=g();return Bt({mutationFn:e=>w.patch(`/api/agents/me/status`,{status:e}),onMutate:async t=>{await e.cancelQueries({queryKey:hf});let n=e.getQueryData(hf);return n?.profile&&e.setQueryData(hf,{profile:"
+    },
+    {
+      "path_template": "/api/leads/${e.leadId}/stage",
+      "module": "leads-DSkCkJbz.js",
+      "offset": 7036,
+      "context": "?{notice:s(`deals.form.movesToOffer`,{name:e.contactName})}:{},...e.move?{beforeCreate:async()=>{await u.post(`/api/leads/${e.leadId}/stage`,{to:`offer_eoi`,expectedUpdatedAt:e.expectedUpdatedAt})}}:{}},onDone:t,onSaved:e=>{t(),r({to:`/deals/$dealId`,params:{dealId:e.deal.id},sea"
+    },
+    {
+      "path_template": "/api/hr",
+      "module": "leave-queries-g32x3w7L.js",
+      "offset": 673,
+      "context": "mployee:t=>[...e.hrLeave,`employee`,t],balances:t=>[...e.hrLeave,`balances`,t],options:e.hrEmployeeOptions},c=`/api/hr`;function l(){return n({queryKey:s.list,queryFn:async()=>(await i.get(`${c}/leave`)).items})}function u(e){return n({queryKey:s.employee(e),"
+    },
+    {
+      "path_template": "/api/finance/vat?quarter=${encodeURIComponent(e)}",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1337,
+      "context": "l:O.vat,quarter:e=>[...O.vat,e??`current`]};function L(e){return t({queryKey:I.quarter(e),queryFn:()=>l.get(e?`/api/finance/vat?quarter=${encodeURIComponent(e)}`:`/api/finance/vat`),placeholderData:e=>e})}function R(e,t){return`/api/finance/vat?quarter=${encodeURIComponent(e)}&format=${t}`}function z"
+    },
+    {
+      "path_template": "/api/finance/vat",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1389,
+      "context": " L(e){return t({queryKey:I.quarter(e),queryFn:()=>l.get(e?`/api/finance/vat?quarter=${encodeURIComponent(e)}`:`/api/finance/vat`),placeholderData:e=>e})}function R(e,t){return`/api/finance/vat?quarter=${encodeURIComponent(e)}&format=${t}`}function z(){let e=r();return"
+    },
+    {
+      "path_template": "/api/finance/vat?quarter=${encodeURIComponent(e)}&format=${t}",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1454,
+      "context": "inance/vat?quarter=${encodeURIComponent(e)}`:`/api/finance/vat`),placeholderData:e=>e})}function R(e,t){return`/api/finance/vat?quarter=${encodeURIComponent(e)}&format=${t}`}function z(){let e=r();return k({mutationFn:e=>l.post(`/api/finance/vat/${encodeURIComponent(e)}/lock`,{expectedState:`unlocked`}),onSettle"
+    },
+    {
+      "path_template": "/api/finance/vat/${encodeURIComponent(e)}/lock",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1572,
+      "context": "nance/vat?quarter=${encodeURIComponent(e)}&format=${t}`}function z(){let e=r();return k({mutationFn:e=>l.post(`/api/finance/vat/${encodeURIComponent(e)}/lock`,{expectedState:`unlocked`}),onSettled:()=>e.invalidateQueries({queryKey:I.all})})}function B(){let e=r();return k({mutationFn:({quarter:e,r"
+    },
+    {
+      "path_template": "/api/finance/vat/${encodeURIComponent(e)}/unlock",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1778,
+      "context": "alidateQueries({queryKey:I.all})})}function B(){let e=r();return k({mutationFn:({quarter:e,reason:t})=>l.post(`/api/finance/vat/${encodeURIComponent(e)}/unlock`,{reason:t}),onSettled:()=>e.invalidateQueries({queryKey:I.all})})}var V=`/api/finance/money-movements`,H={all:O.movements,list:e=>[...O.mov"
+    },
+    {
+      "path_template": "/api/finance/money-movements",
+      "module": "movement-sheet-DjSC5dw8.js",
+      "offset": 1901,
+      "context": "/vat/${encodeURIComponent(e)}/unlock`,{reason:t}),onSettled:()=>e.invalidateQueries({queryKey:I.all})})}var V=`/api/finance/money-movements`,H={all:O.movements,list:e=>[...O.movements,e.kind,e.account]};function U(e,n=!0){return t({queryKey:H.list(e),enabled:n,placeholderData:e=>"
+    },
+    {
+      "path_template": "/api/me/desk/leave",
+      "module": "my-leave-3cpsHZQw.js",
+      "offset": 4373,
+      "context": "et(n.queryHash),suspense:n.suspense})});if(E)throw E.error;return y(S())}var q={mine:[...B.hrLeave,`mine`]},J=`/api/me/desk/leave`;function Y(e){return e.getQueryData(q.mine)}function X(e,t){e.setQueryData(q.mine,t)}function fe(){return a({queryKey:q.mine,queryFn:()=>S."
+    },
+    {
+      "path_template": "/api/hr/settings/leave-policy",
+      "module": "my-leave-3cpsHZQw.js",
+      "offset": 4638,
+      "context": ")=>S.get(J),...U})}function pe(){return a({queryKey:[...B.hrSettings,`leave-policy`,`mine`],queryFn:()=>S.get(`/api/hr/settings/leave-policy`),...U})}function me(){let e=u();return W({mutationFn:e=>S.post(J,e),onMutate:async t=>{await e.cancelQueries({queryKey:q.mine});let n=Y(e);"
+    },
+    {
+      "path_template": "/api/hr/holidays?year=${e}",
+      "module": "my-leave-3cpsHZQw.js",
+      "offset": 6755,
+      "context": "(f&&h&&h>=f?_e(f,h):[]).map(e=>({queryKey:[...B.hrSettings,`holidays`,e,`mine`],queryFn:async()=>(await S.get(`/api/hr/holidays?year=${e}`)).items,...U}))}).flatMap(e=>e.data??[]),N=f&&h?M.filter(e=>e.date>=f&&e.date<=h):[],P=f&&h?se(f,h,j&&y,new Set(N.map(e=>e.date))):null,F=P"
+    },
+    {
+      "path_template": "/api/overview",
+      "module": "overview-Bn1BwERc.js",
+      "offset": 20227,
+      "context": "sName:o(`md:col-span-2`,t?`xl:col-span-4`:`xl:col-span-8`)})]})}var me={queryKey:L.overview,queryFn:()=>m.get(`/api/overview`)};function he(){return s({...me,refetchInterval:3e5})}function ge(){return(0,V.jsx)(b,{\"aria-busy\":`true`,\"aria-label\":d(`common.loading`),"
+    },
+    {
+      "path_template": "/api/finance/billing-parties",
+      "module": "payment-form-BHMx5Bto.js",
+      "offset": 1161,
+      "context": "et r=C(n?e:null).data?.invoice.customerBillingId??null,i=t({queryKey:S.list(!1),queryFn:async()=>(await s.get(`/api/finance/billing-parties`)).parties,enabled:n&&r!==null}).data?.find(e=>e.id===r);return i?.kind===`client`?i.contactId:null}function D({open:e,onOpenChange:t,target"
+    },
+    {
+      "path_template": "/api/invoices${t.size>0?",
+      "module": "payment-form-BHMx5Bto.js",
+      "offset": 2081,
+      "context": "ap),fe=(0,T.useCallback)(async e=>{let t=new URLSearchParams;e.trim()&&t.set(`q`,e.trim());let n=(await s.get(`/api/invoices${t.size>0?`?${t.toString()}`:``}`)).rows.filter(e=>e.balanceFils>0);return de(e=>{let t=new Map(e);for(let e of n)t.set(e.id,{id:e.id,number:e.number,p"
+    },
+    {
+      "path_template": "/api/leads",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 29435,
+      "context": "ueryData(K.detail(t),e=>e&&{...e,lead:{...e.lead,...n,...r}})}function an(e,t){nn(e,e=>e.id===t?null:e)}var Y=`/api/leads`;function on(e,t){let n=new URLSearchParams;e.q&&n.set(`q`,e.q),e.project&&n.set(`project`,e.project),e.stage&&n.set(`stage`,e.stage),e.sour"
+    },
+    {
+      "path_template": "/api/agents",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 30244,
+      "context": ".get(`${Y}/${e}`),enabled:e!==null})}function ln(e){return a({queryKey:K.agents,queryFn:async()=>(await x.get(`/api/agents`)).agents.map(e=>({userId:e.userId,name:e.name})),enabled:e,staleTime:3e5})}function un(){let e=l();return O({mutationFn:e=>x.post(Y,tn(e)),"
+    },
+    {
+      "path_template": "/api/inbox",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 41984,
+      "context": "turn(0,W.useSyncExternalStore)(e=>(Rn.add(e),()=>Rn.delete(e)),()=>zn,()=>zn),e===null?void 0:X.get(e)}var Gn=`/api/inbox`;function Kn(e,t,n=!0){return ne({enabled:n,queryKey:H.list(e,t),initialPageParam:void 0,queryFn:({pageParam:n})=>{let r=new URLSearchParams"
+    },
+    {
+      "path_template": "/api/inbox/messages/${e.id}/file",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 45830,
+      "context": "l),c=()=>{r.invalidateQueries({queryKey:H.person(n)}),r.invalidateQueries({queryKey:H.older(n)})},u=t=>x.post(`/api/inbox/messages/${e.id}/file`,t),d=O({mutationFn:u,onMutate:()=>s(null),onError:e=>{e instanceof C&&e.code===`not_a_client`?a(!0):s(y(e))},onSuccess:c});if(e.clientDocum"
+    },
+    {
+      "path_template": "/api/inbox/people/${u}/${e}",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 55239,
+      "context": ",o]=(0,W.useState)(null),{person:s,conversation:c}=e,u=s.leadId,d=c?.botState??null,f=O({mutationFn:e=>x.post(`/api/inbox/people/${u}/${e}`,{expectedBotState:e===`close`&&a!==null?a:d}),onMutate:()=>i(null),onError:e=>i(e instanceof C&&e.code===`changed`?_(`person.botbar.changed"
+    },
+    {
+      "path_template": "/api/inbox/people",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 59847,
+      "context": "pe:`submit`,className:`flex-1`,\"data-testid\":`media-send`,children:_(`person.media.send`)})]})]})})]})}var Nr=`/api/inbox/people`;function Pr(e,t){switch(t.kind){case`text`:case`note`:return t.kind===`text`&&t.draftId!==void 0?x.post(`/api/inbox/drafts/${t.draftId}/sen"
+    },
+    {
+      "path_template": "/api/inbox/drafts/${t.draftId}/send",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 59971,
+      "context": "ople`;function Pr(e,t){switch(t.kind){case`text`:case`note`:return t.kind===`text`&&t.draftId!==void 0?x.post(`/api/inbox/drafts/${t.draftId}/send`,{clientRef:t.clientRef,body:t.body}):x.post(`${Nr}/${e}/messages`,{clientRef:t.clientRef,kind:t.kind,body:t.body});case`media`:{let n=new F"
+    },
+    {
+      "path_template": "/api/inbox/quick-replies",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 61727,
+      "context": "t,e,r,n),[t,e,r])}function Rr({open:e,onClose:t,onPick:n}){let r=a({queryKey:H.quickReplies,queryFn:()=>x.get(`/api/inbox/quick-replies`),enabled:e,staleTime:3e4}),i=r.data?.quickReplies??[];return(0,G.jsx)(R,{open:e,onOpenChange:e=>!e&&t(),title:_(`person.quick.title`),descr"
+    },
+    {
+      "path_template": "/api/inbox/templates",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 63427,
+      "context": "\\n]/).pop()??``).replace(/^[\\s,;:-]+|[\\s,;:-]+$/g,``).split(/\\s+/).filter(Boolean).slice(-6).join(` `)}var Br=`/api/inbox/templates`;function Vr(e){return a({queryKey:H.templates,queryFn:()=>x.get(Br),enabled:e,staleTime:3e4})}function Hr({open:e,onClose:t,mode:n,send:r})"
+    },
+    {
+      "path_template": "/api/leads",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 72244,
+      "context": "`&&a.push(_(`leadDetail.assign.byRule`)),a}function ri(e){return e.find(e=>e.kind===`assignment`)??null}var Q=`/api/leads`;function $(e,t){e.invalidateQueries({queryKey:[...F.lead,t]}),e.invalidateQueries({queryKey:K.lists})}function ii(){let e=l();return O({mut"
+    },
+    {
+      "path_template": "/api/agents",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 73337,
+      "context": "onSettled:(t,n,{id:r})=>$(e,r)})}function oi(e){return a({queryKey:F.leadAgents,queryFn:async()=>(await x.get(`/api/agents`)).agents.map(e=>({userId:e.userId,name:e.name,status:e.status,openLeads:e.openLeads,maxActiveLeads:e.maxActiveLeads,eligibleNow:e.eligibleN"
+    },
+    {
+      "path_template": "/api/tasks?scope=${n?",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 73888,
+      "context": "leadAgents})}})}function ci(e,t,n){return a({queryKey:[...F.lead,e,`tasks`,t,n],queryFn:async()=>(await x.get(`/api/tasks?scope=${n?`team`:`mine`}&status=${t}&leadId=${e}`)).rows})}function li(e){let t=l();return O({mutationFn:({kind:t,body:n})=>x.post(`${Q}/${e}/activitie"
+    },
+    {
+      "path_template": "/api/inbox/drafts/${e}/discard",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 100698,
+      "context": "let n=l(),[r,i]=(0,W.useState)(null),{draft:a,conversation:o,person:s}=e,c=s.leadId,u=O({mutationFn:e=>x.post(`/api/inbox/drafts/${e}/discard`,{}),onMutate:()=>i(null),onError:e=>i(y(e)),onSettled:()=>{n.invalidateQueries({queryKey:H.person(c)}),n.invalidateQueries({queryKey:H.peop"
+    },
+    {
+      "path_template": "/api/inbox/people/${i}/read",
+      "module": "person-view-CznOcxc8.js",
+      "offset": 103742,
+      "context": "d!=null;(0,W.useEffect)(()=>{if(!r||!i||!o||a===0)return;let e=`${i}:${a}`;n.current!==e&&(n.current=e,x.post(`/api/inbox/people/${i}/read`).then(()=>void t.invalidateQueries({queryKey:H.people})).catch(()=>{}))},[r,i,o,a,t])}function Wi({onBack:e,children:t}){return(0,G.jsxs)(`"
+    },
+    {
+      "path_template": "/api/leads/${e}/stage",
+      "module": "pipeline-CG0rGMGc.js",
+      "offset": 50306,
+      "context": "includes(e.stage)&&t.writeDeals&&t.moveStage?{kind:`move_to_offer`}:{kind:`needs_offer`}}var $n=(e,t)=>f.post(`/api/leads/${e}/stage`,t);async function er(e,t,n,r){let{queryClient:i}=e,a=e.post??$n,o=r?.trim()?r.trim():null;if(n===`lost`&&!o)return{status:`needs_lost_reaso"
+    },
+    {
+      "path_template": "/api/leads/${e.id}",
+      "module": "pipeline-CG0rGMGc.js",
+      "offset": 52320,
+      "context": "ase`refused`:if(a.code===`needs_booking`){let n=await s.fetchQuery({queryKey:O.detail(e.id),queryFn:()=>f.get(`/api/leads/${e.id}`)}),r=Qn({openDealId:n.openDealId,stage:n.lead.stage},{writeDeals:re(l,`deals.write_own`),moveStage:t});if(r.kind===`needs_offer`){_({title:"
+    },
+    {
+      "path_template": "/api/finance/client-funds?cursor=${encodeURIComponent(e)}",
+      "module": "queries-B7vkuemq.js",
+      "offset": 323,
+      "context": ",`ledger`,t]};function a(){return t({queryKey:i.list,initialPageParam:void 0,queryFn:({pageParam:e})=>r.get(e?`/api/finance/client-funds?cursor=${encodeURIComponent(e)}`:`/api/finance/client-funds`),getNextPageParam:e=>e.nextCursor??void 0})}function o(e){return n({queryKey:i.ledger(e??``),queryFn:()=>r.get("
+    },
+    {
+      "path_template": "/api/finance/client-funds",
+      "module": "queries-B7vkuemq.js",
+      "offset": 383,
+      "context": "PageParam:void 0,queryFn:({pageParam:e})=>r.get(e?`/api/finance/client-funds?cursor=${encodeURIComponent(e)}`:`/api/finance/client-funds`),getNextPageParam:e=>e.nextCursor??void 0})}function o(e){return n({queryKey:i.ledger(e??``),queryFn:()=>r.get(`/api/bookings/${e}/client-l"
+    },
+    {
+      "path_template": "/api/bookings/${e}/client-ledger",
+      "module": "queries-B7vkuemq.js",
+      "offset": 522,
+      "context": "getNextPageParam:e=>e.nextCursor??void 0})}function o(e){return n({queryKey:i.ledger(e??``),queryFn:()=>r.get(`/api/bookings/${e}/client-ledger`),enabled:e!==null})}export{a as n,o as r,i as t};"
+    },
+    {
+      "path_template": "/api/finance/bank/${encodeURIComponent(e)}/ledger${a?",
+      "module": "queries-BVB1e_Cz.js",
+      "offset": 286,
+      "context": "){let i=new URLSearchParams;t&&i.set(`from`,t),n&&i.set(`to`,n),r&&i.set(`cursor`,r);let a=i.toString();return`/api/finance/bank/${encodeURIComponent(e)}/ledger${a?`?${a}`:``}`}function o(e,o,s){return t({queryKey:r.one(e,o,s),queryFn:async()=>{let t=null,r=null,c=[];for(let l=0;l<i;l+=1){let i=await n.g"
+    },
+    {
+      "path_template": "/api/bookings",
+      "module": "queries-BjwJ1Ykf.js",
+      "offset": 1529,
+      "context": "ersesEntryId:t,recordedByName:i,createdAt:new Date().toISOString()};return v(e,[...e.entries.map(y),o])}var S=`/api/bookings`,C={detail:t=>[...e.booking,t]};function w(e,t){return i(`booking.unitLabel`,{project:e?.trim()||`-`,unit:t?.trim()||`-`})}function T(e){ret"
+    },
+    {
+      "path_template": "/api/deals",
+      "module": "queries-Bz6uAhAu.js",
+      "offset": 596,
+      "context": "et t=Math.trunc(e/100),n=String(e%100).padStart(2,`0`).replace(/0+$/,``);return n?`${t}.${n}`:String(t)}var m=`/api/deals`,h={lists:e.deals,list:t=>[...e.deals,t],detail:t=>[...e.deal,t],agents:[`deal-agents`]};function g(e,t){let n=new URLSearchParams;e.stage&&"
+    },
+    {
+      "path_template": "/api/leads/${e}/deal",
+      "module": "queries-Bz6uAhAu.js",
+      "offset": 1539,
+      "context": "Fn:e=>a.post(m,e),onSuccess:t=>S(e,t)})}function w(){let e=i();return n({mutationFn:({leadId:e,...t})=>a.post(`/api/leads/${e}/deal`,t),onSuccess:t=>S(e,t)})}function T(){let e=i();return n({mutationFn:({id:e,...t})=>a.patch(`${m}/${e}`,t),onSuccess:t=>S(e,t),onError:(t,{"
+    },
+    {
+      "path_template": "/api/tasks?${r.toString()}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 1368,
+      "context": "d 0,queryFn:({pageParam:n})=>{let r=new URLSearchParams({scope:e,status:t});return n&&r.set(`cursor`,n),i.get(`/api/tasks?${r.toString()}`)},getNextPageParam:e=>e.nextCursor??void 0})}function C(e){return e.getQueriesData({queryKey:b.all})}function w(e,t){for(let[n,r]of t)e.set"
+    },
+    {
+      "path_template": "/api/tasks",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 2069,
+      "context": "i(o,t):r(o):s===`open`?i(o,t):r(o),e.setQueryData(a,c)}}function E(){let e=n();return c({mutationFn:e=>i.post(`/api/tasks`,e),onSuccess:()=>void e.invalidateQueries({queryKey:b.all})})}function D(){let e=n();return c({mutationFn:({id:e,...t})=>i.patch(`/api/task"
+    },
+    {
+      "path_template": "/api/tasks/${e}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 2211,
+      "context": "id e.invalidateQueries({queryKey:b.all})})}function D(){let e=n();return c({mutationFn:({id:e,...t})=>i.patch(`/api/tasks/${e}`,t),onSuccess:t=>{T(e,t.task,`replace`),e.invalidateQueries({queryKey:b.all})}})}function O(){let e=n();return c({mutationFn:({task:e,done:t"
+    },
+    {
+      "path_template": "/api/tasks/${e.id}/${t?",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 2379,
+      "context": ".invalidateQueries({queryKey:b.all})}})}function O(){let e=n();return c({mutationFn:({task:e,done:t})=>i.post(`/api/tasks/${e.id}/${t?`done`:`reopen`}`),onMutate:async({task:t,done:n})=>{await e.cancelQueries({queryKey:b.all});let r=C(e);return T(e,{...t,doneAt:n?new Date()."
+    },
+    {
+      "path_template": "/api/tasks/${e.id}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 2734,
+      "context": "tled:()=>void e.invalidateQueries({queryKey:b.all})})}function k(){let e=n();return c({mutationFn:e=>i.delete(`/api/tasks/${e.id}`),onSuccess:(t,n)=>{T(e,n,`remove`),e.invalidateQueries({queryKey:b.all})}})}function A(e,n){return t({queryKey:x.range(e,n),queryFn:()=>i.g"
+    },
+    {
+      "path_template": "/api/viewings?${new URLSearchParams({from:e,to:n}).toString()}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 2897,
+      "context": "`),e.invalidateQueries({queryKey:b.all})}})}function A(e,n){return t({queryKey:x.range(e,n),queryFn:()=>i.get(`/api/viewings?${new URLSearchParams({from:e,to:n}).toString()}`)})}function j(){let e=n();return c({mutationFn:e=>i.post(`/api/viewings`,e),onSuccess:()=>void e.invalidateQueries({queryKey:x.all})})}func"
+    },
+    {
+      "path_template": "/api/viewings",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 3019,
+      "context": "gs?${new URLSearchParams({from:e,to:n}).toString()}`)})}function j(){let e=n();return c({mutationFn:e=>i.post(`/api/viewings`,e),onSuccess:()=>void e.invalidateQueries({queryKey:x.all})})}function M(){let e=n();return c({mutationFn:({id:e,...t})=>i.patch(`/api/view"
+    },
+    {
+      "path_template": "/api/viewings/${e}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 3164,
+      "context": "id e.invalidateQueries({queryKey:x.all})})}function M(){let e=n();return c({mutationFn:({id:e,...t})=>i.patch(`/api/viewings/${e}`,t),onSuccess:()=>void e.invalidateQueries({queryKey:x.all})})}function N(){let e=n();return c({mutationFn:({id:e,status:t})=>i.post(`/api/v"
+    },
+    {
+      "path_template": "/api/viewings/${e}/status",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 3317,
+      "context": "e.invalidateQueries({queryKey:x.all})})}function N(){let e=n();return c({mutationFn:({id:e,status:t})=>i.post(`/api/viewings/${e}/status`,{status:t}),onSuccess:()=>void e.invalidateQueries({queryKey:x.all})})}function P(){let e=n();return c({mutationFn:e=>i.delete(`/api/viewin"
+    },
+    {
+      "path_template": "/api/viewings/${e}",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 3472,
+      "context": "cess:()=>void e.invalidateQueries({queryKey:x.all})})}function P(){let e=n();return c({mutationFn:e=>i.delete(`/api/viewings/${e}`),onSuccess:()=>void e.invalidateQueries({queryKey:x.all})})}async function F(e){let t=new URLSearchParams;return e.trim()&&t.set(`q`,e.trim"
+    },
+    {
+      "path_template": "/api/leads${t.size?",
+      "module": "queries-C7kfwfGI.js",
+      "offset": 3649,
+      "context": "Key:x.all})})}async function F(e){let t=new URLSearchParams;return e.trim()&&t.set(`q`,e.trim()),(await i.get(`/api/leads${t.size?`?${t.toString()}`:``}`)).rows.slice(0,20).map(e=>({id:e.id,name:e.contactName,hint:e.phoneE164??e.email}))}export{v as _,P as a,D as c,A as "
+    },
+    {
+      "path_template": "/api/finance/cash",
+      "module": "queries-CaomWhqU.js",
+      "offset": 194,
+      "context": ".js\";var r={all:e.cash,balance:[...e.cash,`balance`]};function i(){return t({queryKey:r.all,queryFn:()=>n.get(`/api/finance/cash`)})}function a(e=!0){return t({queryKey:r.balance,queryFn:()=>n.get(`/api/finance/cash/balance`),enabled:e})}export{a as n,i as t};"
+    },
+    {
+      "path_template": "/api/finance/cash/balance",
+      "module": "queries-CaomWhqU.js",
+      "offset": 281,
+      "context": ".all,queryFn:()=>n.get(`/api/finance/cash`)})}function a(e=!0){return t({queryKey:r.balance,queryFn:()=>n.get(`/api/finance/cash/balance`),enabled:e})}export{a as n,i as t};"
+    },
+    {
+      "path_template": "/api/finance/bank-accounts",
+      "module": "queries-DF5i3Anj.js",
+      "offset": 216,
+      "context": ",r as i}from\"./api-Bjw-7XAh.js\";import{l as a,s as o}from\"./iban-DUIhykOu.js\";import\"./src-BswlubZb.js\";var s=`/api/finance/bank-accounts`,c={all:e.bankAccounts,choices:[...e.bankAccounts,`choices`]};function l(e=!0){return n({queryKey:c.all,queryFn:async()=>(await i.get(s)).ba"
+    },
+    {
+      "path_template": "/api/bookings/client-money/bank-accounts",
+      "module": "queries-DF5i3Anj.js",
+      "offset": 480,
+      "context": "t i.get(s)).bankAccounts,enabled:e})}function u(e){return n({queryKey:c.choices,queryFn:async()=>(await i.get(`/api/bookings/client-money/bank-accounts`)).bankAccounts,enabled:e,staleTime:6e4})}function d(e){return{name:e.name.trim(),bankName:e.bankName.trim(),accountNumber:o(e.accountNumber"
+    },
+    {
+      "path_template": "/api/ai/settings",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 217,
+      "context": "`settings`],a=e=>[`ai`,`models`,e],o=e=>[`ai`,`usage`,e];function s(e){return t({queryKey:i,queryFn:()=>r.get(`/api/ai/settings`),enabled:e})}function c(e,n){return t({queryKey:a(e),queryFn:()=>r.post(`/api/ai/models`,{provider:e}),enabled:n,staleTime:3e5,retry:!1})}f"
+    },
+    {
+      "path_template": "/api/ai/models",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 308,
+      "context": ",queryFn:()=>r.get(`/api/ai/settings`),enabled:e})}function c(e,n){return t({queryKey:a(e),queryFn:()=>r.post(`/api/ai/models`,{provider:e}),enabled:n,staleTime:3e5,retry:!1})}function l(t,r,a=[]){let o=n();return e({mutationFn:t,onMutate:async e=>{if(!r)return{prev"
+    },
+    {
+      "path_template": "/api/ai/providers/${e}/key",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 801,
+      "context": "of a)o.invalidateQueries({queryKey:e})},onSettled:()=>o.invalidateQueries({queryKey:i})})}var u=e=>l(t=>r.put(`/api/ai/providers/${e}/key`,{apiKey:t}),void 0,[a(e)]),d=e=>l(()=>r.delete(`/api/ai/providers/${e}/key`),void 0,[a(e)]),f=e=>l(t=>r.put(`/api/ai/providers/${e}/model`,"
+    },
+    {
+      "path_template": "/api/ai/providers/${e}/key",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 877,
+      "context": "ueryKey:i})})}var u=e=>l(t=>r.put(`/api/ai/providers/${e}/key`,{apiKey:t}),void 0,[a(e)]),d=e=>l(()=>r.delete(`/api/ai/providers/${e}/key`),void 0,[a(e)]),f=e=>l(t=>r.put(`/api/ai/providers/${e}/model`,t),(t,n)=>({...t,providers:t.providers.map(t=>t.id===e?{...t,model:n.model}:"
+    },
+    {
+      "path_template": "/api/ai/providers/${e}/model",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 938,
+      "context": "`,{apiKey:t}),void 0,[a(e)]),d=e=>l(()=>r.delete(`/api/ai/providers/${e}/key`),void 0,[a(e)]),f=e=>l(t=>r.put(`/api/ai/providers/${e}/model`,t),(t,n)=>({...t,providers:t.providers.map(t=>t.id===e?{...t,model:n.model}:t)})),p=e=>l(()=>r.post(`/api/ai/providers/${e}/activate`));fun"
+    },
+    {
+      "path_template": "/api/ai/providers/${e}/activate",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 1069,
+      "context": "e}/model`,t),(t,n)=>({...t,providers:t.providers.map(t=>t.id===e?{...t,model:n.model}:t)})),p=e=>l(()=>r.post(`/api/ai/providers/${e}/activate`));function m(t){let a=n();return e({mutationFn:()=>r.post(`/api/ai/providers/${t}/test`),onSettled:()=>a.invalidateQueries({queryKey:i})})}"
+    },
+    {
+      "path_template": "/api/ai/providers/${t}/test",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 1161,
+      "context": "p=e=>l(()=>r.post(`/api/ai/providers/${e}/activate`));function m(t){let a=n();return e({mutationFn:()=>r.post(`/api/ai/providers/${t}/test`),onSettled:()=>a.invalidateQueries({queryKey:i})})}var h=e=>l(t=>r.put(`/api/ai/features/${e}/override`,t)),g=e=>l(()=>r.delete(`/api/ai/fe"
+    },
+    {
+      "path_template": "/api/ai/features/${e}/override",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 1262,
+      "context": "=>r.post(`/api/ai/providers/${t}/test`),onSettled:()=>a.invalidateQueries({queryKey:i})})}var h=e=>l(t=>r.put(`/api/ai/features/${e}/override`,t)),g=e=>l(()=>r.delete(`/api/ai/features/${e}/override`));function _(e,n){return t({queryKey:o(e),queryFn:()=>r.get(`/api/ai/usage?month=$"
+    },
+    {
+      "path_template": "/api/ai/features/${e}/override",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 1319,
+      "context": "nvalidateQueries({queryKey:i})})}var h=e=>l(t=>r.put(`/api/ai/features/${e}/override`,t)),g=e=>l(()=>r.delete(`/api/ai/features/${e}/override`));function _(e,n){return t({queryKey:o(e),queryFn:()=>r.get(`/api/ai/usage?month=${e}`),enabled:n})}export{d as a,f as c,_ as i,h as l,c as"
+    },
+    {
+      "path_template": "/api/ai/usage?month=${e}",
+      "module": "queries-DQJtTnOQ.js",
+      "offset": 1412,
+      "context": "=>l(()=>r.delete(`/api/ai/features/${e}/override`));function _(e,n){return t({queryKey:o(e),queryFn:()=>r.get(`/api/ai/usage?month=${e}`),enabled:n})}export{d as a,f as c,_ as i,h as l,c as n,g as o,s as r,u as s,p as t,m as u};"
+    },
+    {
+      "path_template": "/api/invoices",
+      "module": "queries-DXU_OLQe.js",
+      "offset": 1878,
+      "context": "ceof RangeError)return null;throw e}}function S(e,t){return{enabled:e!==``,staleTime:t===`draft`?0:1/0}}var C=`/api/invoices`,w={scope:l.invoices,list:e=>[...l.invoices,`list`,e],detail:e=>[...l.invoices,`detail`,e],html:(e,t)=>[...l.invoices,`html`,e,t]};function "
+    },
+    {
+      "path_template": "/api/finance/einvoice/${e}/retry",
+      "module": "queries-DXU_OLQe.js",
+      "offset": 3797,
+      "context": "ost(`${C}/${e}/send`,t?{to:t}:{}),onSuccess:t=>k(e,t)})}function L(){let e=n();return o({mutationFn:e=>r.post(`/api/finance/einvoice/${e}/retry`,{}),onSuccess:()=>void e.invalidateQueries({queryKey:l.invoices})})}function R(){let e=n();return o({mutationFn:e=>r.post(`${C}/${e}/conver"
+    },
+    {
+      "path_template": "/api/payments",
+      "module": "queries-DXgWU7Qb.js",
+      "offset": 241,
+      "context": "on-CTky8zwN.js\";import{Yn as i,r as a}from\"./api-Bjw-7XAh.js\";import{t as o}from\"./queries-DXU_OLQe.js\";var s=`/api/payments`,c={scope:t.payments,list:e=>[...t.payments,`list`,e]};function l(e,t){let n=new URLSearchParams;e.from&&n.set(`from`,e.from),e.to&&n.set(`t"
+    },
+    {
+      "path_template": "/api/finance/billing-parties",
+      "module": "queries-DfOr2_Z0.js",
+      "offset": 144,
+      "context": "2IGi.js\";import{t}from\"./useMutation-CTky8zwN.js\";import{Ln as n,Yn as r,r as i}from\"./api-Bjw-7XAh.js\";var a=`/api/finance/billing-parties`,o={lists:e.billingParties,list:t=>[...e.billingParties,{archived:t}]};function s(e){return n({queryKey:o.list(e),queryFn:async()=>(await i."
+    },
+    {
+      "path_template": "/api/contacts",
+      "module": "queries-LyW6Oge7.js",
+      "offset": 820,
+      "context": "{n}`:/^0[2-9]\\d{7}$/.test(n)&&(n=`+971${n.slice(1)}`),d.test(n)?{ok:!0,e164:n}:{ok:!1,reason:`invalid`}}var p=`/api/contacts`,m={lists:a.contacts,list:e=>[...a.contacts,e],detail:e=>[...a.contact,e]};function h(e,t){let n=new URLSearchParams;e.q&&n.set(`q`,e.q),e.k"
+    },
+    {
+      "path_template": "/api/commissions",
+      "module": "queries-Q6YEkRkm.js",
+      "offset": 267,
+      "context": "as i,Yn as a,r as o}from\"./api-Bjw-7XAh.js\";var s={scope:t.commissions,list:e=>[...t.commissions,`list`,e]},c=`/api/commissions`;function l(e,t){let n=new URLSearchParams;e.status&&n.set(`status`,e.status),e.agentId&&n.set(`agentId`,e.agentId),e.payeeKind&&n.set(`paye"
+    },
+    {
+      "path_template": "/api/commission-payees",
+      "module": "queries-Q6YEkRkm.js",
+      "offset": 1267,
+      "context": "ason:t}),onSettled:()=>f(e)})}var h={all:t.commissionPayees,list:(e,n)=>[...t.commissionPayees,`list`,e,n]},g=`/api/commission-payees`;function _(e={}){let t=e.archived??!1,n=e.q??``;return i({queryKey:h.list(t,n),enabled:e.enabled??!0,placeholderData:e=>e,queryFn:()=>{let "
+    },
+    {
+      "path_template": "/api/clients",
+      "module": "read-confirm-Ba-B2NZp.js",
+      "offset": 1804,
+      "context": "testid\":`make-client-yes`,onClick:()=>void a(n),children:o(`clients.make.confirm`)})]})]})})}var P=e(a(),1),F=`/api/clients`,I={lists:A.clients,list:e=>[...A.clients,e],file:e=>[...A.clientFile,e],history:e=>[...A.clientDocumentHistory,e]};function ce(e,t){let n=n"
+    },
+    {
+      "path_template": "/api/clients/documents/${e}/read",
+      "module": "read-confirm-Ba-B2NZp.js",
+      "offset": 10324,
+      "context": "peg`||t===`image/jpg`||t===`image/png`||t===`image/webp`||t===`application/pdf`}function Q(e,t){return c.post(`/api/clients/documents/${e}/read`,t?{kind:t}:{})}function $({warnings:e,testId:t=`read-warnings`}){return e.length===0?null:(0,N.jsx)(`ul`,{className:`m-0 flex list-none fle"
+    },
+    {
+      "path_template": "/api/clients/reads/${e}/apply",
+      "module": "read-confirm-Ba-B2NZp.js",
+      "offset": 15323,
+      "context": "nd)?t.kind:void 0),onSuccess:e=>{let t=G(e);h(t?be(t):new Set)}}),S=d({mutationFn:({readId:e,body:t})=>c.post(`/api/clients/reads/${e}/apply`,t),onSuccess:t=>{a.setQueryData(I.file(e),t),a.invalidateQueries({queryKey:I.lists}),a.invalidateQueries({queryKey:k.detail(e)}),a.invalida"
+    },
+    {
+      "path_template": "/api/finance/statements",
+      "module": "reconcile-CklNnlp-.js",
+      "offset": 2980,
+      "context": "ements:e=>[...K.bank,`statements`,e],statement:e=>[...K.bank,`statement`,e],lines:e=>[...K.bank,`lines`,e]},X=`/api/finance/statements`;async function De(e,t){return(await g.post(`${X}/${encodeURIComponent(e)}/files/${t}/url`,{})).url}var Oe=`/api/finance/reconcile`,ke=30;fu"
+    },
+    {
+      "path_template": "/api/finance/reconcile",
+      "module": "reconcile-CklNnlp-.js",
+      "offset": 3112,
+      "context": "ts`;async function De(e,t){return(await g.post(`${X}/${encodeURIComponent(e)}/files/${t}/url`,{})).url}var Oe=`/api/finance/reconcile`,ke=30;function Ae(e,t=!1){return r({queryKey:Y.statements(e),queryFn:async()=>(await g.get(e?`${X}?bankAccountId=${encodeURIComponent(e)}`:"
+    },
+    {
+      "path_template": "/api/invoices${t.size>0?",
+      "module": "reconcile-CklNnlp-.js",
+      "offset": 8440,
+      "context": "Map),I=(0,J.useCallback)(async e=>{let t=new URLSearchParams;e.trim()&&t.set(`q`,e.trim());let n=(await g.get(`/api/invoices${t.size>0?`?${t.toString()}`:``}`)).rows.filter(e=>e.balanceFils>0);return P(e=>new Map([...e,...n.map(e=>[e.id,e.number??e.id])])),n.map(e=>({value:e."
+    },
+    {
+      "path_template": "/api/finance/reconcile/${encodeURIComponent(e)}/suggest",
+      "module": "reconcile-CklNnlp-.js",
+      "offset": 16570,
+      "context": "re,{label:p(`reconcile.match.part`),checked:a,onChange:o})]})})}function rt(e){return q({mutationFn:t=>g.post(`/api/finance/reconcile/${encodeURIComponent(e)}/suggest`,t?{after:t}:{})})}function it(e){if(e.action===`match`)return p(`reconcile.suggest.matches`,{kind:P(e.entryKind),label:V(e.entryLabel)});le"
+    },
+    {
+      "path_template": "/api/finance/recurring",
+      "module": "recurring-DXTMXILf.js",
+      "offset": 3311,
+      "context": "Z`}))]]),G=U.forwardRef((e,t)=>U.createElement(l,{ref:t,...e,weights:W}));G.displayName=`PlayIcon`;var le=G,K=`/api/finance/recurring`,q={all:H.recurring};function ue(){return n({queryKey:q.all,queryFn:()=>f.get(K)})}function J(e){return{vendor:e.vendor.trim(),description:e"
+    },
+    {
+      "path_template": "/api/finance/salaries",
+      "module": "salaries-CurXyOCd.js",
+      "offset": 1380,
+      "context": ")===``?null:e.reference.trim(),note:e.note.trim()===``?null:e.note.trim()}}var H=(e,t=18)=>s(e,t),U=e=>o(e),W=`/api/finance/salaries`,G={all:L.salaries,month:e=>[...L.salaries,e]};function K(e,n=!0){return t({queryKey:G.month(e),enabled:n,placeholderData:e=>e,queryFn:()=>d"
+    },
+    {
+      "path_template": "/api/hr/holidays?year=${e}",
+      "module": "settings-CPShCVel.js",
+      "offset": 1258,
+      "context": "ral:[...k.hrSettings,`general`]};function I(e){return n({queryKey:F.holidays(e),queryFn:async()=>(await l.get(`/api/hr/holidays?year=${e}`)).items})}function L(){let e=i();return A({mutationFn:({holiday:e,date:t,name:n})=>e?l.patch(`/api/hr/holidays/${e.id}`,{date:t,name:n,expe"
+    },
+    {
+      "path_template": "/api/hr/holidays/${e.id}",
+      "module": "settings-CPShCVel.js",
+      "offset": 1380,
+      "context": "idays?year=${e}`)).items})}function L(){let e=i();return A({mutationFn:({holiday:e,date:t,name:n})=>e?l.patch(`/api/hr/holidays/${e.id}`,{date:t,name:n,expectedUpdatedAt:e.updatedAt}):l.post(`/api/hr/holidays`,{date:t,name:n}),onSettled:()=>e.invalidateQueries({queryKey:F.hol"
+    },
+    {
+      "path_template": "/api/hr/holidays",
+      "module": "settings-CPShCVel.js",
+      "offset": 1461,
+      "context": "e,date:t,name:n})=>e?l.patch(`/api/hr/holidays/${e.id}`,{date:t,name:n,expectedUpdatedAt:e.updatedAt}):l.post(`/api/hr/holidays`,{date:t,name:n}),onSettled:()=>e.invalidateQueries({queryKey:F.holidayLists})})}function R(){let e=i();return A({mutationFn:e=>l.delete(`/a"
+    },
+    {
+      "path_template": "/api/hr/holidays/${e.id}",
+      "module": "settings-CPShCVel.js",
+      "offset": 1616,
+      "context": ":()=>e.invalidateQueries({queryKey:F.holidayLists})})}function R(){let e=i();return A({mutationFn:e=>l.delete(`/api/hr/holidays/${e.id}`),onSettled:()=>e.invalidateQueries({queryKey:F.holidayLists})})}function z(){return n({queryKey:F.policy,queryFn:()=>l.get(`/api/hr/setting"
+    },
+    {
+      "path_template": "/api/hr/settings/leave-policy",
+      "module": "settings-CPShCVel.js",
+      "offset": 1766,
+      "context": "=>e.invalidateQueries({queryKey:F.holidayLists})})}function z(){return n({queryKey:F.policy,queryFn:()=>l.get(`/api/hr/settings/leave-policy`)})}function B(){let e=i();return A({mutationFn:({policy:e,expectedUpdatedAt:t})=>l.put(`/api/hr/settings/leave-policy`,{policy:e,expectedUp"
+    },
+    {
+      "path_template": "/api/hr/settings/leave-policy",
+      "module": "settings-CPShCVel.js",
+      "offset": 1885,
+      "context": "settings/leave-policy`)})}function B(){let e=i();return A({mutationFn:({policy:e,expectedUpdatedAt:t})=>l.put(`/api/hr/settings/leave-policy`,{policy:e,expectedUpdatedAt:t}),onSuccess:t=>e.setQueryData(F.policy,t),onSettled:()=>e.invalidateQueries({queryKey:F.policy})})}function V"
+    },
+    {
+      "path_template": "/api/hr/settings/sensitive-roles",
+      "module": "settings-CPShCVel.js",
+      "offset": 2108,
+      "context": ":()=>e.invalidateQueries({queryKey:F.policy})})}function V(){return n({queryKey:F.sensitive,queryFn:()=>l.get(`/api/hr/settings/sensitive-roles`)})}function H(){let e=i();return A({mutationFn:({roles:e,expectedUpdatedAt:t})=>l.put(`/api/hr/settings/sensitive-roles`,{roles:e,expectedU"
+    },
+    {
+      "path_template": "/api/hr/settings/sensitive-roles",
+      "module": "settings-CPShCVel.js",
+      "offset": 2229,
+      "context": "ttings/sensitive-roles`)})}function H(){let e=i();return A({mutationFn:({roles:e,expectedUpdatedAt:t})=>l.put(`/api/hr/settings/sensitive-roles`,{roles:e,expectedUpdatedAt:t}),onSuccess:t=>e.setQueryData(F.sensitive,t),onSettled:()=>e.invalidateQueries({queryKey:F.sensitive})})}funct"
+    },
+    {
+      "path_template": "/api/hr/settings/general",
+      "module": "settings-CPShCVel.js",
+      "offset": 2458,
+      "context": "()=>e.invalidateQueries({queryKey:F.sensitive})})}function U(){return n({queryKey:F.general,queryFn:()=>l.get(`/api/hr/settings/general`)})}function W(){let e=i();return A({mutationFn:e=>l.put(`/api/hr/settings/general`,e),onSuccess:t=>e.setQueryData(F.general,t),onSettled:()"
+    },
+    {
+      "path_template": "/api/hr/settings/general",
+      "module": "settings-CPShCVel.js",
+      "offset": 2541,
+      "context": ".general,queryFn:()=>l.get(`/api/hr/settings/general`)})}function W(){let e=i();return A({mutationFn:e=>l.put(`/api/hr/settings/general`,e),onSuccess:t=>e.setQueryData(F.general,t),onSettled:()=>e.invalidateQueries({queryKey:F.general})})}var G=r(),K=4,q=e=>e===0?s(`hr.genera"
+    },
+    {
+      "path_template": "/api/ledger/opening-balances/preview",
+      "module": "starting-balances-DIX4XubY.js",
+      "offset": 861,
+      "context": "text/tab-separated-values`;function D(e,t){let n=new FormData;return n.set(`date`,t),n.set(`file`,e),l.upload(`/api/ledger/opening-balances/preview`,n)}function O(){return[{id:`code`,header:s(`startingBalances.col.code`),width:`96px`,cell:e=>(0,T.jsx)(`span`,{className:`tabular-nums`,chi"
+    },
+    {
+      "path_template": "/api/ledger/opening-balances/commit",
+      "module": "starting-balances-DIX4XubY.js",
+      "offset": 4816,
+      "context": "(null),[O,k]=(0,w.useState)(null),j=u({mutationFn:({f:e,d:t})=>D(e,t),onSuccess:k}),M=u({mutationFn:e=>l.post(`/api/ledger/opening-balances/commit`,{fileId:e.fileId,date:e.date}),onSuccess:e=>{t({title:s(`startingBalances.posted`,{number:e.journal.number}),tone:`success`}),k(null),x(nul"
+    },
+    {
+      "path_template": "/api/deals${t.size>0?",
+      "module": "status-chip-BpZuhdBt.js",
+      "offset": 6252,
+      "context": " 0,se=(0,B.useCallback)(async e=>{let t=new URLSearchParams;return e.trim()&&t.set(`q`,e.trim()),(await l.get(`/api/deals${t.size>0?`?${t.toString()}`:``}`)).rows.map(e=>({value:e.id,label:e.reference,hint:[e.buyerName,e.projectName].filter(Boolean).join(` / `)}))},[]),Q=("
+    },
+    {
+      "path_template": "/api/system/health",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1019,
+      "context": "FFR.js\";var N=e(c(),1),P=[`system`,`health`],F=[`system`,`ops-settings`],I=e=>n({queryKey:P,queryFn:()=>f.get(`/api/system/health`),enabled:e,refetchInterval:6e4}),L=(e,t,n)=>{let r=new URLSearchParams;for(let[e,n]of Object.entries(t))n&&r.set(e,n);n&&r.set(`cursor`,n);"
+    },
+    {
+      "path_template": "/api/system/jobs",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1312,
+      "context": "rn i?`${e}?${i}`:e};function R(e,t){return k({queryKey:[`system`,`jobs`,e,t],queryFn:({pageParam:n})=>f.get(L(`/api/system/jobs`,{job:e,status:t},n)),initialPageParam:void 0,getNextPageParam:e=>e.next??void 0})}function z(e){return k({queryKey:[`system`,`errors`,e],qu"
+    },
+    {
+      "path_template": "/api/system/errors",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1501,
+      "context": "m:e=>e.next??void 0})}function z(e){return k({queryKey:[`system`,`errors`,e],queryFn:({pageParam:t})=>f.get(L(`/api/system/errors`,{resolved:String(e)},t)),initialPageParam:void 0,getNextPageParam:e=>e.next??void 0})}var B=e=>n({queryKey:[`system`,`error`,e],queryFn:()="
+    },
+    {
+      "path_template": "/api/system/errors/${e}",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1668,
+      "context": "Param:void 0,getNextPageParam:e=>e.next??void 0})}var B=e=>n({queryKey:[`system`,`error`,e],queryFn:()=>f.get(`/api/system/errors/${e}`),enabled:e!==null});function V(){let e=o();return A({mutationFn:({id:e,resolve:t})=>f.post(`/api/system/errors/${e}/${t?`resolve`:`reopen`}"
+    },
+    {
+      "path_template": "/api/system/errors/${e}/${t?",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1785,
+      "context": "ystem/errors/${e}`),enabled:e!==null});function V(){let e=o();return A({mutationFn:({id:e,resolve:t})=>f.post(`/api/system/errors/${e}/${t?`resolve`:`reopen`}`),onSettled:()=>e.invalidateQueries({queryKey:[`system`]})})}var H=e=>n({queryKey:F,queryFn:()=>f.get(`/api/system/ops-se"
+    },
+    {
+      "path_template": "/api/system/ops-settings",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 1936,
+      "context": "eopen`}`),onSettled:()=>e.invalidateQueries({queryKey:[`system`]})})}var H=e=>n({queryKey:F,queryFn:()=>f.get(`/api/system/ops-settings`),enabled:e});function U(){let e=o();return A({mutationFn:e=>f.put(`/api/system/ops-settings`,e),onSuccess:t=>e.setQueryData(F,t),onError:()"
+    },
+    {
+      "path_template": "/api/system/ops-settings",
+      "module": "system-health-BXnZtoCm.js",
+      "offset": 2029,
+      "context": "ueryFn:()=>f.get(`/api/system/ops-settings`),enabled:e});function U(){let e=o();return A({mutationFn:e=>f.put(`/api/system/ops-settings`,e),onSuccess:t=>e.setQueryData(F,t),onError:()=>e.invalidateQueries({queryKey:F})})}var W=a(),G=t(`sysHealth.error.sourceValue`,s),K=e=>s.i"
+    },
+    {
+      "path_template": "/api/users",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 1780,
+      "context": "L.jsx)(`option`,{value:e,children:p(e)},e))})}function V(){return r({queryKey:z,queryFn:async()=>(await l.get(`/api/users`)).users})}function H(){let e=a(),{toast:t}=j();function n(n){return{onMutate:async t=>{await e.cancelQueries({queryKey:z});let r=e.getQuery"
+    },
+    {
+      "path_template": "/api/users/${e}/role",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 2199,
+      "context": "})},onSettled:()=>e.invalidateQueries({queryKey:z})}}return{changeRole:d({mutationFn:({id:e,role:t})=>l.patch(`/api/users/${e}/role`,{role:t}),...n((e,{role:t})=>({...e,role:t})),onSuccess:(e,{role:n})=>t({title:s(`users.roleChanged`,{role:p(n)}),tone:`success`})}),deacti"
+    },
+    {
+      "path_template": "/api/users/${e}/deactivate",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 2397,
+      "context": "n})=>t({title:s(`users.roleChanged`,{role:p(n)}),tone:`success`})}),deactivate:d({mutationFn:({id:e})=>l.post(`/api/users/${e}/deactivate`,{}),...n(e=>({...e,deactivatedAt:new Date().toISOString()})),onSuccess:(e,{email:n})=>t({title:s(`users.deactivated`,{email:n}),tone:`succe"
+    },
+    {
+      "path_template": "/api/users/${e}/reactivate",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 2615,
+      "context": "l:n})=>t({title:s(`users.deactivated`,{email:n}),tone:`success`})}),reactivate:d({mutationFn:({id:e})=>l.post(`/api/users/${e}/reactivate`,{}),...n(e=>({...e,deactivatedAt:null})),onSuccess:(e,{email:n})=>t({title:s(`users.reactivated`,{email:n}),tone:`success`})}),rename:d({mu"
+    },
+    {
+      "path_template": "/api/users/${e}",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 2817,
+      "context": ")=>t({title:s(`users.reactivated`,{email:n}),tone:`success`})}),rename:d({mutationFn:({id:e,name:t})=>l.patch(`/api/users/${e}`,{name:t}),...n((e,{name:t})=>({...e,name:t})),onSuccess:(n,{id:r})=>{t({title:s(`users.nameSaved`),tone:`success`}),r===e.getQueryData(F)?."
+    },
+    {
+      "path_template": "/api/users/invite",
+      "module": "users-Dd7K8H9P.js",
+      "offset": 8857,
+      "context": "0,I.useState)(``),[_,v]=(0,I.useState)(o.includes(`agent`)?`agent`:o[0]??`viewer`),b=d({mutationFn:()=>l.post(`/api/users/invite`,{email:u,role:_,...p.trim()?{name:p.trim()}:{}}),onSuccess:({user:e})=>{r.setQueryData(z,t=>t&&[...t,{...e,name:p.trim(),twoFactorEnabled:!"
+    },
+    {
+      "path_template": "/api/bot/settings",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14066,
+      "context": "tings`],Z=[`bot`,`quick-replies`],Q=[`bot`,`templates`];function Ze(e){return s({queryKey:X,queryFn:()=>h.get(`/api/bot/settings`),enabled:e})}function Qe(){let e=l();return B({mutationFn:e=>h.put(`/api/bot/settings`,e),onSuccess:t=>e.setQueryData(X,t),onSettled:()=>e."
+    },
+    {
+      "path_template": "/api/bot/settings",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14153,
+      "context": "ey:X,queryFn:()=>h.get(`/api/bot/settings`),enabled:e})}function Qe(){let e=l();return B({mutationFn:e=>h.put(`/api/bot/settings`,e),onSuccess:t=>e.setQueryData(X,t),onSettled:()=>e.invalidateQueries({queryKey:X})})}function $e(e){return s({queryKey:Z,queryFn:async()=>"
+    },
+    {
+      "path_template": "/api/bot/quick-replies",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14325,
+      "context": "led:()=>e.invalidateQueries({queryKey:X})})}function $e(e){return s({queryKey:Z,queryFn:async()=>(await h.get(`/api/bot/quick-replies`)).quickReplies,enabled:e})}function et(){let e=l(),t=()=>e.invalidateQueries({queryKey:Z});return{create:B({mutationFn:e=>h.post(`/api/bot/"
+    },
+    {
+      "path_template": "/api/bot/quick-replies",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14479,
+      "context": "led:e})}function et(){let e=l(),t=()=>e.invalidateQueries({queryKey:Z});return{create:B({mutationFn:e=>h.post(`/api/bot/quick-replies`,e),onSettled:t}),update:B({mutationFn:({id:e,expectedUpdatedAt:t,...n})=>h.patch(`/api/bot/quick-replies/${e}`,{expectedUpdatedAt:t,...n}),"
+    },
+    {
+      "path_template": "/api/bot/quick-replies/${e}",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14585,
+      "context": "ost(`/api/bot/quick-replies`,e),onSettled:t}),update:B({mutationFn:({id:e,expectedUpdatedAt:t,...n})=>h.patch(`/api/bot/quick-replies/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),archive:B({mutationFn:e=>h.post(`/api/bot/quick-replies/${e}/archive`),onSuccess:t=>e.setQueryDat"
+    },
+    {
+      "path_template": "/api/bot/quick-replies/${e}/archive",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14689,
+      "context": "patch(`/api/bot/quick-replies/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),archive:B({mutationFn:e=>h.post(`/api/bot/quick-replies/${e}/archive`),onSuccess:t=>e.setQueryData(Z,t.quickReplies),onSettled:t}),reorder:B({mutationFn:e=>h.post(`/api/bot/quick-replies/order`,{ids:e}),onMuta"
+    },
+    {
+      "path_template": "/api/bot/quick-replies/order",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 14820,
+      "context": "es/${e}/archive`),onSuccess:t=>e.setQueryData(Z,t.quickReplies),onSettled:t}),reorder:B({mutationFn:e=>h.post(`/api/bot/quick-replies/order`,{ids:e}),onMutate:async t=>{await e.cancelQueries({queryKey:Z});let n=e.getQueryData(Z);if(n){let r=new Map(n.map(e=>[e.id,e]));e.setQueryD"
+    },
+    {
+      "path_template": "/api/bot/templates",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15246,
+      "context": "tQueryData(Z,t.quickReplies),onSettled:t})}}function tt(e){return s({queryKey:Q,queryFn:async()=>(await h.get(`/api/bot/templates`)).templates,enabled:e})}function nt(){let e=l(),t=()=>e.invalidateQueries({queryKey:Q});return{create:B({mutationFn:e=>h.post(`/api/bot/tem"
+    },
+    {
+      "path_template": "/api/bot/templates",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15393,
+      "context": "led:e})}function nt(){let e=l(),t=()=>e.invalidateQueries({queryKey:Q});return{create:B({mutationFn:e=>h.post(`/api/bot/templates`,e),onSettled:t}),update:B({mutationFn:({id:e,expectedUpdatedAt:t,...n})=>h.patch(`/api/bot/templates/${e}`,{expectedUpdatedAt:t,...n}),onSe"
+    },
+    {
+      "path_template": "/api/bot/templates/${e}",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15495,
+      "context": ">h.post(`/api/bot/templates`,e),onSettled:t}),update:B({mutationFn:({id:e,expectedUpdatedAt:t,...n})=>h.patch(`/api/bot/templates/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),submit:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/submit`),onSettled:t}),archive:B({mutatio"
+    },
+    {
+      "path_template": "/api/bot/templates/${e}/submit",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15594,
+      "context": ")=>h.patch(`/api/bot/templates/${e}`,{expectedUpdatedAt:t,...n}),onSettled:t}),submit:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/submit`),onSettled:t}),archive:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/archive`),onSettled:t}),check:B({mutationFn:()=>h.post(`/api/bot/te"
+    },
+    {
+      "path_template": "/api/bot/templates/${e}/archive",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15674,
+      "context": "ubmit:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/submit`),onSettled:t}),archive:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/archive`),onSettled:t}),check:B({mutationFn:()=>h.post(`/api/bot/templates/refresh`),onSuccess:t=>e.setQueryData(Q,t.templates),onSettled:t})}}funct"
+    },
+    {
+      "path_template": "/api/bot/templates/refresh",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 15754,
+      "context": "chive:B({mutationFn:e=>h.post(`/api/bot/templates/${e}/archive`),onSettled:t}),check:B({mutationFn:()=>h.post(`/api/bot/templates/refresh`),onSuccess:t=>e.setQueryData(Q,t.templates),onSettled:t})}}function rt(){let e=$e(!0),{reorder:t,archive:n}=et(),{toast:r}=j(),[i,a]=(0,G.u"
+    },
+    {
+      "path_template": "/api/bot/try",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 28800,
+      "context": "(null),c=(0,G.useRef)(null),l=(0,G.useRef)(e.length===0?1:(e[e.length-1]?.id??0)+1),u=B({mutationFn:e=>h.post(`/api/bot/try`,{text:e})}),d=B({mutationFn:()=>h.post(`/api/bot/try/reset`)});(0,G.useEffect)(()=>{n.current||(n.current=!0,e.length===0&&d.mutate())},[])"
+    },
+    {
+      "path_template": "/api/bot/try/reset",
+      "module": "whatsapp-BYpl10s6.js",
+      "offset": 28854,
+      "context": "0?1:(e[e.length-1]?.id??0)+1),u=B({mutationFn:e=>h.post(`/api/bot/try`,{text:e})}),d=B({mutationFn:()=>h.post(`/api/bot/try/reset`)});(0,G.useEffect)(()=>{n.current||(n.current=!0,e.length===0&&d.mutate())},[]),(0,G.useEffect)(()=>{let e=c.current;e&&(e.scrollTop=e.scro"
+    }
+  ]
+}

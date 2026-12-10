@@ -1,0 +1,1 @@
+import{s as e}from"./realtime-B8AN2IGi.js";import{Ln as t,r as n}from"./api-Bjw-7XAh.js";var r={all:e.cash,balance:[...e.cash,`balance`]};function i(){return t({queryKey:r.all,queryFn:()=>n.get(`/api/finance/cash`)})}function a(e=!0){return t({queryKey:r.balance,queryFn:()=>n.get(`/api/finance/cash/balance`),enabled:e})}export{a as n,i as t};

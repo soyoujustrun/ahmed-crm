@@ -1,0 +1,1 @@
+import{In as e,Xn as t}from"./api-Bjw-7XAh.js";var n=t();function r({html:t,title:r,className:i}){return(0,n.jsx)(`iframe`,{title:r,srcDoc:t,sandbox:``,referrerPolicy:`no-referrer`,className:e(`block aspect-[210/297] w-full max-w-[794px] border border-hairline bg-white`,i)})}export{r as t};

@@ -1,0 +1,1 @@
+import"./api-Bjw-7XAh.js";import{on as e}from"./src-BswlubZb.js";var t=[`auto`,...e];export{t};

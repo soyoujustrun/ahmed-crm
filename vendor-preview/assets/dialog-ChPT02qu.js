@@ -1,0 +1,1 @@
+import{t as e}from"./window-C2nSsgLM.js";import{Xn as t}from"./api-Bjw-7XAh.js";var n=t();function r({open:t,onOpenChange:r,title:i,description:a,children:o,className:s,size:c=`sm`}){return(0,n.jsx)(e,{open:t,onOpenChange:r,title:i,...a?{description:a}:{},...s?{className:s}:{},size:c,bodyClassName:`lg:[--window-pad:16px]`,children:o})}export{r as t};
