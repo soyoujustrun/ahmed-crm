@@ -5,6 +5,7 @@
   "description": "Ahmed Homegrown CRM local frontend preview",
   "scripts": {
     "start": "python3 scripts/serve_local.py",
-    "test": "python3 scripts/test_local.py"
+    "test": "python3 scripts/test_local.py",
+    "build": "python3 scripts/build_pages.py"
   }
 }

@@ -40,3 +40,9 @@ The capture does not recover server code, original TypeScript, database migratio
 The editable presentation layer lives in `ui/theme.css` and `ui/theme.js`, injected by the local server. Typography and the light palette follow https://lalithu.github.io/: Iowan/Palatino serif headings, system sans-serif controls, monospace labels, white surfaces and Primary Blue (#0070FF) accents. Light mode is fixed for now, including when the system uses dark mode.
 
 The original captured assets remain unchanged. The app title and header read Ahmed Homegrown CRM, with 🌆 as the site logo and favicon. The local preview is still read only. No separate Cloudflare deployment is configured or published by this refresh.
+
+## GitHub Pages frontend preview
+
+GitHub Actions builds and publishes the static demo when `main` changes. In repository Settings → Pages, select **GitHub Actions** as the source. The expected URL is https://soyoujustrun.github.io/ahmed-crm/.
+
+Build locally with `npm run build` or `python3 scripts/build_pages.py`. Generated files are in `dist/` and are not committed. The export includes only synthetic demo responses, requires no sign-in, disables realtime and service workers, and blocks saving form entries. It does not connect to the vendor backend.

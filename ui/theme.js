@@ -12,10 +12,10 @@
   new MutationObserver(syncTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   const refresh = () => {
     document.documentElement.dataset.ahmedPath = location.pathname.slice((window.AHMED_BASE || '').length) || '/';
-    if (!document.querySelector('link[href="/ui/favicon.svg"]')) {
+    if (!document.querySelector('link[data-ahmed-icon]')) {
     document.querySelectorAll('link[rel*="icon"]').forEach(el => el.remove());
     const favicon = document.createElement('link');
-    favicon.rel = 'icon'; favicon.type = 'image/svg+xml'; favicon.href = '/ui/favicon.svg';
+    favicon.rel = 'icon'; favicon.type = 'image/svg+xml'; favicon.href = (window.AHMED_BASE || '') + '/ui/favicon.svg'; favicon.dataset.ahmedIcon = 'true';
     document.head.appendChild(favicon);
     }
     if (document.title !== 'Ahmed Homegrown CRM') document.title = 'Ahmed Homegrown CRM';
@@ -33,7 +33,7 @@
       if (oldName && oldName !== brand) oldName.hidden = true;
     }
     document.querySelectorAll('button, [role="menuitem"]').forEach(button => {
-      if (/^sign out$/i.test(button.textContent.trim())) button.hidden = true;
+      if (/^sign out$/i.test((button.getAttribute('aria-label') || button.textContent).trim())) button.hidden = true;
     });
     const banner = document.querySelector('[data-testid="demo-banner"]');
     if (banner && banner.textContent !== 'Frontend preview · No backend connected · Form entries aren’t saved') banner.textContent = 'Frontend preview · No backend connected · Form entries aren’t saved';
