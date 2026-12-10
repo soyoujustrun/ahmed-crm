@@ -1,28 +1,17 @@
 /* Typography and light palette drawn from https://lalithu.github.io/assets/main.css.
-   Dark palette adapted for equivalent contrast. */
+   Light mode is intentionally fixed for this preview. */
 :root, :root[data-theme="light"] {
   --ahmed-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
   --ahmed-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --ahmed-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --font-body: var(--ahmed-sans); --font-sans: var(--ahmed-sans); --font-display: var(--ahmed-serif);
   --pe-bg: #fdfdfd; --pe-fg: #17171c; --pe-card: #ffffff; --pe-card-2: #f5f5fa;
-  --pe-hairline: #e5e5ed; --pe-muted: #62626f; --pe-gold-text: #5856d6; --pe-gold-mark: #5856d6;
-  --pe-focus: #5856d6; --pe-primary: #5856d6; --pe-on-primary: #fff;
+  --pe-hairline: #e5e5ed; --pe-muted: #62626f; --pe-gold-text: #005ecf; --pe-gold-mark: #0070FF;
+  --pe-focus: #0070FF; --pe-primary: #0070FF; --pe-on-primary: #fff;
   --pe-success: #23654a; --pe-warning: #805a16; --pe-danger: #a13042; --pe-on-danger: #fff; --pe-overlay: #19182d66;
-  --color-gold: #5856d6; --color-gold-deep: #4845ba; --color-gold-light: #deddf9;
-  --ahmed-soft: #eeedfc; --ahmed-shadow: 0 8px 30px #1b184209;
+  --color-gold: #0070FF; --color-gold-deep: #005bd1; --color-gold-light: #dbeaff;
+  --ahmed-soft: #eaf2ff; --ahmed-shadow: 0 8px 30px #1b184209;
   color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root, :root[data-theme="dark"], :root[data-theme="light"] {
-    --pe-bg: #141419; --pe-fg: #efedf6; --pe-card: #1c1c24; --pe-card-2: #252530;
-    --pe-hairline: #353540; --pe-muted: #b4b1c1; --pe-gold-text: #b8b4ff; --pe-gold-mark: #a39bff;
-    --pe-focus: #b8b4ff; --pe-primary: #b8b4ff; --pe-on-primary: #211d48;
-    --pe-success: #8dd5b3; --pe-warning: #eac27c; --pe-danger: #f3a2b0; --pe-on-danger: #28151d; --pe-overlay: #0009;
-    --color-gold: #b8b4ff; --color-gold-deep: #a39bff; --color-gold-light: #35304f;
-    --ahmed-soft: #2b2746; --ahmed-shadow: 0 8px 30px #0002;
-    color-scheme: dark;
-  }
 }
 html, body { font-family: var(--ahmed-sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
 body { background: var(--pe-bg); color: var(--pe-fg); }
@@ -35,8 +24,8 @@ main h1 + p { max-width: 70ch; color: var(--pe-muted); font-size: 16px; }
 header { min-height: 76px; background: var(--pe-card) !important; border-bottom-color: var(--pe-hairline) !important; }
 header [data-logo], header [hidden] { display: none !important; }
 .ahmed-brand { display: inline-flex; gap: 12px; align-items: center; color: var(--pe-fg); text-decoration: none; padding: 10px 0; }
-.ahmed-monogram { width: 40px; height: 42px; display: grid; place-items: center; border: 1px solid var(--pe-hairline); border-radius: 11px; background: var(--ahmed-soft); color: var(--pe-gold-text); font: 30px/1 var(--ahmed-serif); padding-bottom: 4px; }
-.ahmed-wordmark { font: 25px/1.1 var(--ahmed-serif); letter-spacing: -.04em; white-space: nowrap; }
+.ahmed-monogram { width: 42px; height: 42px; flex: 0 0 42px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 0; background: transparent; color: inherit; font: 38px/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; padding: 0; }
+.ahmed-wordmark { display: flex; flex-direction: column; justify-content: center; font: 23px/1.1 var(--ahmed-serif); letter-spacing: -.04em; white-space: nowrap; }
 .ahmed-wordmark small { display: block; margin-top: 5px; color: var(--pe-muted); font: 9px/1.4 var(--ahmed-mono); text-transform: uppercase; letter-spacing: .1em; }
 [data-testid="demo-banner"] { min-height: 30px !important; padding: 6px 16px !important; background: var(--ahmed-soft) !important; color: var(--pe-gold-text) !important; border: 0 !important; font: 10px/1.5 var(--ahmed-mono) !important; letter-spacing: .04em; text-align: center; }
 [data-testid="side-rail"] { background: var(--pe-card) !important; padding-top: 20px; width: 220px; }
@@ -72,8 +61,8 @@ main [data-testid="empty-state"], main .border-dashed { background: var(--pe-car
 [data-testid="bottom-tabs"] a, [data-testid="bottom-tabs"] button { font-size: 11px !important; }
 @media (max-width: 1023px) {
   header { min-height: 68px; }
-  .ahmed-wordmark { font-size: 23px; }
-  .ahmed-monogram { width: 35px; height: 37px; font-size: 27px; }
+  .ahmed-wordmark { font-size: 20px; }
+  .ahmed-monogram { width: 36px; height: 36px; flex-basis: 40px; width: 40px; height: 40px; font-size: 34px; }
   main h1 { font-size: 34px !important; }
   main > div > div:first-child:has(h1) { padding-top: 24px; padding-bottom: 20px; }
   [role="group"] { gap: 5px; }
@@ -89,3 +78,8 @@ main [data-testid="empty-state"], main .border-dashed { background: var(--pe-car
 body:has(#root h3):not(:has(#root nav[aria-label="Primary"])) #workspace-recovery { display: flex; }
 #workspace-recovery a { padding: 4px 8px; border-radius: 6px; }
 #workspace-recovery a:hover { background: var(--ahmed-soft); }
+
+@media (max-width: 430px) { .ahmed-wordmark { font-size: 18px; } .ahmed-wordmark small { font-size: 8px; } .ahmed-brand { gap: 8px; } }
+
+/* Authentication controls are absent from this local, synthetic preview. */
+button[hidden], [role="menuitem"][hidden] { display: none !important; }

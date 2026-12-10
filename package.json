@@ -1,0 +1,10 @@
+{
+  "name": "ahmed-crm",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ahmed Homegrown CRM local frontend preview",
+  "scripts": {
+    "start": "python3 scripts/serve_local.py",
+    "test": "python3 scripts/test_local.py"
+  }
+}

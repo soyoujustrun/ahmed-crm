@@ -1,33 +1,42 @@
-/* Ahmed CRM presentation layer. Captured application assets remain unchanged. */
+/* Ahmed Homegrown CRM presentation layer. Captured application assets remain unchanged. */
 (() => {
-  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  // This isolated local preview always uses a synthetic identity.
+  try { localStorage.removeItem('pe-sign-out-pending'); } catch {}
   const syncTheme = () => {
-    const theme = media.matches ? 'dark' : 'light';
+    const theme = 'light';
     if (document.documentElement.dataset.theme !== theme) document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;
     try { localStorage.setItem('pe-theme', theme); } catch {}
   };
   syncTheme();
-  media.addEventListener('change', syncTheme);
   new MutationObserver(syncTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   const refresh = () => {
-    document.documentElement.dataset.ahmedPath = location.pathname;
-    if (document.title !== 'Ahmed CRM') document.title = 'Ahmed CRM';
+    document.documentElement.dataset.ahmedPath = location.pathname.slice((window.AHMED_BASE || '').length) || '/';
+    if (!document.querySelector('link[href="/ui/favicon.svg"]')) {
+    document.querySelectorAll('link[rel*="icon"]').forEach(el => el.remove());
+    const favicon = document.createElement('link');
+    favicon.rel = 'icon'; favicon.type = 'image/svg+xml'; favicon.href = '/ui/favicon.svg';
+    document.head.appendChild(favicon);
+    }
+    if (document.title !== 'Ahmed Homegrown CRM') document.title = 'Ahmed Homegrown CRM';
     const header = document.querySelector('header');
     const logo = header?.querySelector('[data-logo]');
     if (logo && !header.querySelector('.ahmed-brand')) {
       logo.hidden = true;
       const brand = document.createElement('a');
       brand.className = 'ahmed-brand';
-      brand.href = '/';
-      brand.setAttribute('aria-label', 'Ahmed CRM home');
-      brand.innerHTML = '<span class="ahmed-monogram" aria-hidden="true">a.</span><span class="ahmed-wordmark">Ahmed CRM<small>Real estate workspace</small></span>';
+      brand.href = (window.AHMED_BASE || '') + '/';
+      brand.setAttribute('aria-label', 'Ahmed Homegrown CRM home');
+      brand.innerHTML = '<span class="ahmed-monogram" aria-hidden="true">🌆</span><span class="ahmed-wordmark">Ahmed Homegrown CRM<small>Real estate workspace</small></span>';
       logo.parentElement.insertBefore(brand, logo);
       const oldName = logo.nextElementSibling;
       if (oldName && oldName !== brand) oldName.hidden = true;
     }
+    document.querySelectorAll('button, [role="menuitem"]').forEach(button => {
+      if (/^sign out$/i.test(button.textContent.trim())) button.hidden = true;
+    });
     const banner = document.querySelector('[data-testid="demo-banner"]');
-    if (banner && banner.textContent !== 'Preview workspace · Sample data · Read only') banner.textContent = 'Preview workspace · Sample data · Read only';
+    if (banner && banner.textContent !== 'Frontend preview · No backend connected · Form entries aren’t saved') banner.textContent = 'Frontend preview · No backend connected · Form entries aren’t saved';
   };
   const start = () => {
     refresh();

@@ -62,7 +62,7 @@ class LocalChecks(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertIn(b'Local preview', body)
         self.assertIn(b'/ui/theme.css', body)
-        self.assertIn(b'<title>Ahmed CRM</title>', body)
+        self.assertIn(b'<title>Ahmed Homegrown CRM</title>', body)
         self.assertIn("connect-src 'self'", headers['Content-Security-Policy'])
         self.assertIn("worker-src 'none'", headers['Content-Security-Policy'])
 
@@ -84,6 +84,12 @@ class LocalChecks(unittest.TestCase):
         self.assertIn('aria-label="Recovery navigation"', body)
         self.assertIn('href="/leads"', body)
         self.assertGreater(body.index('id="workspace-recovery"'), body.index('id="root"'))
+
+    def test_sign_in_routes_open_workspace(self):
+        for path in ['/sign-in', '/two-factor', '/sign-out']:
+            status, headers, _ = self.request('GET', path)
+            self.assertEqual(status, 302)
+            self.assertEqual(headers['Location'], '/leads')
 
     def test_identity_is_synthetic(self):
         status, headers, body = self.request('GET', '/api/me')

@@ -11,3 +11,9 @@ __pycache__/
 .DS_Store
 private/
 raw-evidence/
+
+# Generated demo build and Cloudflare local state
+dist/
+.wrangler/
+.dev.vars
+.dev.vars.*

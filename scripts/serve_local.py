@@ -8,12 +8,14 @@ from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
+import importlib
+import preview_fixtures
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = ROOT / 'vendor-preview'
 USER = {'id': '01AAAAAAAAAAAAAAAAAAAAAAAA', 'name': 'Local Inspector',
         'email': 'inspector@local.test', 'role': 'admin', 'twoFactorEnabled': False}
-PERMISSIONS = sorted(set(re.findall(
+PERMISSIONS = sorted({'leads.settings', 'settings.bot', 'hr.pay_read', 'hr.pay_write', 'hr.sensitive', 'finance.reopen_period'} | set(re.findall(
     r'''["'`]((?:leads|deals|contacts|clients|bookings|inbox|tasks|viewings|users|agents|finance|expenses|hr|settings|ai|assistant|notifications|files|company|ops|digest)\.(?:read(?:_own|_all|_team|_pay|_sensitive)?|write(?:_own|_all|_team|_pay|_sensitive)?|manage|use|self|approve_team|pay|sensitive|export|delete|reveal|company|leads|ai|whatsapp))["'`]''',
     '\n'.join(p.read_text() for p in (STATIC / 'assets').glob('*.js')))))
 
@@ -23,6 +25,9 @@ def now():
 
 
 def fixture(path):
+    extra = importlib.reload(preview_fixtures).get(path)
+    if extra is not None:
+        return extra
     if path == '/api/me':
         return {'user': USER, 'permissions': PERMISSIONS, 'demoMode': True,
                 'twoFactor': {'state': 'ok', 'enrolled': False}, 'localInspection': True}
@@ -100,8 +105,15 @@ class Handler(BaseHTTPRequestHandler):
         if not self.valid_host():
             return self.send_json(403, {'error': 'invalid_host'})
         path = urlsplit(self.path).path
+        if path.rstrip('/') in ('/sign-in', '/two-factor', '/sign-out'):
+            self.send_response(302)
+            self.send_header('Location', '/leads')
+            self.end_headers()
+            return
         if path.startswith('/api/'):
             body = fixture(path)
+            if body is None and re.search(r'/(deals|invoices|statements|bank)/[0-9A-Z]{26}', path):
+                return self.send_json(404, {'error': 'not_found'})
             if body is None:
                 return self.send_json(501, {'error': 'local_not_implemented',
                     'message': 'No inferred local contract has been implemented for this route.', 'path': path})
@@ -115,10 +127,12 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(403, {'error': 'invalid_path'})
         if path == '/' or (not candidate.is_file() and '.' not in Path(path).name):
             data = (STATIC / 'index.html').read_text()
-            data = data.replace('<title>Premium Edge OS</title>', '<title>Ahmed CRM</title>')
+            data = data.replace('<title>Premium Edge OS</title>', '<title>Ahmed Homegrown CRM</title>')
             data = re.sub(r'<script>try\{var s=localStorage.getItem\("pe-theme"\).*?</script>', '', data)
+            data = re.sub(r'<link[^>]+rel="(?:icon|apple-touch-icon)"[^>]*>', '', data)
+            data = data.replace('</head>', '<link rel="icon" type="image/svg+xml" href="/ui/favicon.svg"></head>')
             data = data.replace('</head>', '<link rel="stylesheet" href="/ui/theme.css"><script src="/ui/theme.js"></script></head>')
-            data = data.replace('</body>', '<nav id="workspace-recovery" aria-label="Recovery navigation"><a href="/leads">← Back to workspace</a><a href="/">Overview</a></nav><aside id="local-inspection-notice">Local preview · Sample data · Changes are not saved</aside></body>')
+            data = data.replace('</body>', '<nav id="workspace-recovery" aria-label="Recovery navigation"><a href="/leads">← Back to workspace</a><a href="/">Overview</a></nav><aside id="local-inspection-notice">Local preview · Sample data · Form entries aren’t saved</aside></body>')
             return self.send_bytes(200, data.encode(), 'text/html; charset=utf-8')
         if not candidate.is_file():
             return self.send_json(404, {'error': 'local_asset_missing'})
