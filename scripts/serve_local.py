@@ -102,13 +102,17 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(200, body)
         if path == '/sw.js':
             return self.send_json(404, {'error': 'service_worker_disabled_locally'})
-        candidate = (STATIC / path.lstrip('/')).resolve()
-        if not candidate.is_relative_to(STATIC.resolve()):
+        asset_root = ROOT / 'ui' if path.startswith('/ui/') else STATIC
+        relative_path = path[len('/ui/'):] if path.startswith('/ui/') else path.lstrip('/')
+        candidate = (asset_root / relative_path).resolve()
+        if not candidate.is_relative_to(asset_root.resolve()):
             return self.send_json(403, {'error': 'invalid_path'})
         if path == '/' or (not candidate.is_file() and '.' not in Path(path).name):
             data = (STATIC / 'index.html').read_text()
-            data = data.replace('<title>Premium Edge OS</title>', '<title>Premium Edge OS | Local Inspection</title>')
-            data = data.replace('</body>', '<aside style="position:fixed;right:12px;bottom:12px;z-index:99999;background:#f6dd86;color:#171717;padding:8px 12px;font:12px sans-serif;border:1px solid #171717;max-width:330px">LOCAL INSPECTION · synthetic empty data · writes and external services disabled</aside></body>')
+            data = data.replace('<title>Premium Edge OS</title>', '<title>Ahmed CRM</title>')
+            data = re.sub(r'<script>try\{var s=localStorage.getItem\("pe-theme"\).*?</script>', '', data)
+            data = data.replace('</head>', '<link rel="stylesheet" href="/ui/theme.css"><script src="/ui/theme.js"></script></head>')
+            data = data.replace('</body>', '<aside id="local-inspection-notice">Local preview · Sample data · Changes are not saved</aside></body>')
             return self.send_bytes(200, data.encode(), 'text/html; charset=utf-8')
         if not candidate.is_file():
             return self.send_json(404, {'error': 'local_asset_missing'})

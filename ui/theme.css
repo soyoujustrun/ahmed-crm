@@ -1,0 +1,86 @@
+/* Typography and light palette drawn from https://lalithu.github.io/assets/main.css.
+   Dark palette adapted for equivalent contrast. */
+:root, :root[data-theme="light"] {
+  --ahmed-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --ahmed-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ahmed-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-body: var(--ahmed-sans); --font-sans: var(--ahmed-sans); --font-display: var(--ahmed-serif);
+  --pe-bg: #fdfdfd; --pe-fg: #17171c; --pe-card: #ffffff; --pe-card-2: #f5f5fa;
+  --pe-hairline: #e5e5ed; --pe-muted: #62626f; --pe-gold-text: #5856d6; --pe-gold-mark: #5856d6;
+  --pe-focus: #5856d6; --pe-primary: #5856d6; --pe-on-primary: #fff;
+  --pe-success: #23654a; --pe-warning: #805a16; --pe-danger: #a13042; --pe-on-danger: #fff; --pe-overlay: #19182d66;
+  --color-gold: #5856d6; --color-gold-deep: #4845ba; --color-gold-light: #deddf9;
+  --ahmed-soft: #eeedfc; --ahmed-shadow: 0 8px 30px #1b184209;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root, :root[data-theme="dark"], :root[data-theme="light"] {
+    --pe-bg: #141419; --pe-fg: #efedf6; --pe-card: #1c1c24; --pe-card-2: #252530;
+    --pe-hairline: #353540; --pe-muted: #b4b1c1; --pe-gold-text: #b8b4ff; --pe-gold-mark: #a39bff;
+    --pe-focus: #b8b4ff; --pe-primary: #b8b4ff; --pe-on-primary: #211d48;
+    --pe-success: #8dd5b3; --pe-warning: #eac27c; --pe-danger: #f3a2b0; --pe-on-danger: #28151d; --pe-overlay: #0009;
+    --color-gold: #b8b4ff; --color-gold-deep: #a39bff; --color-gold-light: #35304f;
+    --ahmed-soft: #2b2746; --ahmed-shadow: 0 8px 30px #0002;
+    color-scheme: dark;
+  }
+}
+html, body { font-family: var(--ahmed-sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+body { background: var(--pe-bg); color: var(--pe-fg); }
+h1,h2,h3,.font-display { font-family: var(--ahmed-serif); font-variation-settings: normal; }
+main h1 { font-size: clamp(32px, 4vw, 42px) !important; font-weight: 400 !important; line-height: 1.15 !important; letter-spacing: -.035em !important; }
+main h2 { font-size: 23px !important; font-weight: 400 !important; line-height: 1.3 !important; letter-spacing: -.02em !important; text-transform: none !important; }
+main h3 { font-size: 22px !important; font-weight: 400 !important; letter-spacing: -.015em; }
+main p { line-height: 1.65; }
+main h1 + p { max-width: 70ch; color: var(--pe-muted); font-size: 16px; }
+header { min-height: 76px; background: var(--pe-card) !important; border-bottom-color: var(--pe-hairline) !important; }
+header [data-logo], header [hidden] { display: none !important; }
+.ahmed-brand { display: inline-flex; gap: 12px; align-items: center; color: var(--pe-fg); text-decoration: none; padding: 10px 0; }
+.ahmed-monogram { width: 40px; height: 42px; display: grid; place-items: center; border: 1px solid var(--pe-hairline); border-radius: 11px; background: var(--ahmed-soft); color: var(--pe-gold-text); font: 30px/1 var(--ahmed-serif); padding-bottom: 4px; }
+.ahmed-wordmark { font: 25px/1.1 var(--ahmed-serif); letter-spacing: -.04em; white-space: nowrap; }
+.ahmed-wordmark small { display: block; margin-top: 5px; color: var(--pe-muted); font: 9px/1.4 var(--ahmed-mono); text-transform: uppercase; letter-spacing: .1em; }
+[data-testid="demo-banner"] { min-height: 30px !important; padding: 6px 16px !important; background: var(--ahmed-soft) !important; color: var(--pe-gold-text) !important; border: 0 !important; font: 10px/1.5 var(--ahmed-mono) !important; letter-spacing: .04em; text-align: center; }
+[data-testid="side-rail"] { background: var(--pe-card) !important; padding-top: 20px; width: 220px; }
+[data-testid="side-rail"] a { margin: 3px 12px; border-radius: 8px; padding: 10px 12px; font-size: 14px; min-height: 42px; }
+[data-testid="side-rail"] a:hover { background: var(--pe-card-2); }
+[data-testid="side-rail"] a[aria-current="page"], [data-testid="side-rail"] a[data-status="active"] { background: var(--ahmed-soft) !important; color: var(--pe-gold-text) !important; box-shadow: none !important; }
+[data-testid="side-rail"] p { font: 10px/1.8 var(--ahmed-mono); letter-spacing: .11em; color: var(--pe-muted); margin: 16px 20px 7px; }
+[data-testid="rail-account"] { padding: 15px 18px; }
+[data-testid="connection-dot"] { display: none !important; }
+button[aria-label="Toggle theme"] { display: none !important; }
+button, input, select, textarea { font-family: var(--ahmed-sans); }
+button { text-transform: none !important; letter-spacing: 0 !important; font-size: 14px !important; font-weight: 500; border-radius: 8px; }
+button.bg-primary { box-shadow: 0 2px 5px #28206012; padding-left: 18px; padding-right: 18px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--pe-focus); outline-offset: 3px; }
+input:not([type="checkbox"]):not([type="radio"]), select, textarea { border-radius: 8px !important; background: var(--pe-card) !important; font-size: 14px !important; border-color: var(--pe-hairline) !important; }
+input:not([type="checkbox"]):not([type="radio"]), select { min-height: 42px; }
+::placeholder { color: var(--pe-muted); opacity: 1; }
+[role="group"] button, [role="tablist"] button { min-height: 36px; padding: 8px 12px; }
+button[aria-pressed="true"], button[role="tab"][aria-selected="true"] { background: var(--ahmed-soft) !important; color: var(--pe-gold-text) !important; border-color: transparent !important; }
+main { padding-bottom: 16px; }
+main > div > div:first-child:has(h1) { padding-top: 32px; padding-bottom: 24px; gap: 14px; }
+table { font-size: 14px; background: var(--pe-card); }
+th, thead button { font-family: var(--ahmed-mono) !important; font-size: 10px !important; letter-spacing: .05em !important; text-transform: uppercase !important; font-weight: 400 !important; color: var(--pe-muted); }
+thead { background: var(--pe-card-2); }
+th,td { padding-top: 14px !important; padding-bottom: 14px !important; }
+main .border-dashed { border-style: solid !important; }
+main [data-testid="empty-state"], main .border-dashed { background: var(--pe-card); border-radius: 12px; border-color: var(--pe-hairline); }
+[role="dialog"] { border-radius: 16px !important; box-shadow: var(--ahmed-shadow); }
+[role="dialog"] h2 { font: 30px/1.2 var(--ahmed-serif) !important; letter-spacing: -.03em; }
+[role="dialog"] label { font-size: 13px; }
+#local-inspection-notice { display: block; border-top: 1px solid var(--pe-hairline); color: var(--pe-muted); background: var(--pe-card); padding: 6px 16px; text-align: center; font: 10px/1.5 var(--ahmed-mono); }
+[data-testid="bottom-tabs"] { background: var(--pe-card) !important; border-color: var(--pe-hairline); }
+[data-testid="bottom-tabs"] a, [data-testid="bottom-tabs"] button { font-size: 11px !important; }
+@media (max-width: 1023px) {
+  header { min-height: 68px; }
+  .ahmed-wordmark { font-size: 23px; }
+  .ahmed-monogram { width: 35px; height: 37px; font-size: 27px; }
+  main h1 { font-size: 34px !important; }
+  main > div > div:first-child:has(h1) { padding-top: 24px; padding-bottom: 20px; }
+  [role="group"] { gap: 5px; }
+  #local-inspection-notice { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+@media (max-width: 1023px) {
+  main header div:has(> input[type="search"]) { flex: 1 1 0%; width: auto; min-width: 0; }
+  [data-ahmed-path="/leads"] main .border-dashed button { display: none; }
+}

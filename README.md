@@ -34,3 +34,9 @@ python3 scripts/test_local.py
 ```
 
 The capture does not recover server code, original TypeScript, database migrations, source history or hosting-account ownership. A new backend must be implemented and verified against explicit requirements. The original compiled assets are retained as a baseline; local behavior is supplied separately by the harness.
+
+## Ahmed CRM appearance
+
+The editable presentation layer lives in `ui/theme.css` and `ui/theme.js`, injected by the local server. Typography and the light palette follow https://lalithu.github.io/: Iowan/Palatino serif headings, system sans-serif controls, monospace labels, warm white surfaces and violet accents. Dark mode uses a matching high-contrast palette. Both modes follow `prefers-color-scheme` and update when the system appearance changes.
+
+The original captured assets remain unchanged. The app title and header read Ahmed CRM. The local preview is still read only. No separate Cloudflare deployment is configured or published by this refresh.

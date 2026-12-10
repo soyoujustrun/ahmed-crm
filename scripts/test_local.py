@@ -60,9 +60,16 @@ class LocalChecks(unittest.TestCase):
     def test_spa_routes_have_local_notice(self):
         status, headers, body = self.request('GET', '/leads')
         self.assertEqual(status, 200)
-        self.assertIn(b'LOCAL INSPECTION', body)
+        self.assertIn(b'Local preview', body)
+        self.assertIn(b'/ui/theme.css', body)
+        self.assertIn(b'<title>Ahmed CRM</title>', body)
         self.assertIn("connect-src 'self'", headers['Content-Security-Policy'])
         self.assertIn("worker-src 'none'", headers['Content-Security-Policy'])
+
+    def test_theme_assets_are_served_without_path_escape(self):
+        self.assertEqual(self.request('GET', '/ui/theme.css')[0], 200)
+        self.assertEqual(self.request('GET', '/ui/theme.js')[0], 200)
+        self.assertEqual(self.request('GET', '/ui/../README.md')[0], 403)
 
     def test_identity_is_synthetic(self):
         status, headers, body = self.request('GET', '/api/me')
